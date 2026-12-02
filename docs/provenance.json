@@ -1,0 +1,36 @@
+{
+  "project": "Iterative Density Peeling",
+  "documented_algorithm_version": "0.3.0",
+  "import_date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "import_scope": "documentation_only",
+  "algorithm_source_acquired": false,
+  "algorithm_runs_in_this_import": 0,
+  "materials": [
+    {
+      "path": "docs/review/IDP_0.3.0_technical_review.docx",
+      "original_filename": "IDP_0.3.0_技术摘要与算法审核稿 (3).docx",
+      "bytes": 339855,
+      "sha256": "3d036b5565db74d2b852fa761cc1876e0c02ca0c4cbde6853b99aa6f1302c5ed",
+      "content_modified": false,
+      "role": "technical_review_document",
+      "evidence_level": "document_claims_not_rerun"
+    }
+  ],
+  "excluded_duplicate_group": {
+    "original_filenames": [
+      "IDP_0.3.0_技术摘要与算法审核稿.docx",
+      "IDP_0.3.0_技术摘要与算法审核稿 (1).docx",
+      "IDP_0.3.0_技术摘要与算法审核稿 (2).docx"
+    ],
+    "bytes_each": 45974,
+    "sha256": "bc220b6cec4e77c89ea9ef1aa560e0b82e1298f9f4078fa27cc938de4b4772f6",
+    "relation_to_selected_review": "earlier_distinct_text_not_copies_of_selected_review"
+  },
+  "missing_materials": [
+    "0.3.0 frozen source package",
+    "peer review supplement package",
+    "latest paired verification package"
+  ],
+  "license": "Existing repository MIT LICENSE retained without modification; third-party rights require separate review."
+}

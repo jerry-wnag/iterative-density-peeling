@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">IDP Iterative Density Peeling</title>
+  <desc id="desc">Two complementary working points, archive and specialist, for rare geometric structure screening.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1730"/><stop offset="1" stop-color="#152d48"/></linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <g fill="none" stroke-width="1.5" transform="translate(970 150)">
+    <ellipse rx="140" ry="110" stroke="#275270"/>
+    <ellipse rx="105" ry="80" stroke="#3e7794"/>
+    <ellipse rx="68" ry="49" stroke="#5bb8c7"/>
+    <ellipse rx="30" ry="22" stroke="#90e6d0"/>
+  </g>
+  <g fill="#90e6d0"><circle cx="1075" cy="150" r="4"/><circle cx="970" cy="70" r="4"/><circle cx="902" cy="150" r="4"/><circle cx="970" cy="199" r="4"/></g>
+  <text x="58" y="94" fill="#90e6d0" font-family="Segoe UI,Arial,sans-serif" font-size="18" letter-spacing="4">GEOMETRIC STRUCTURE SCREENING</text>
+  <text x="55" y="174" fill="#f1f6fb" font-family="Segoe UI,Arial,sans-serif" font-size="70" font-weight="700">IDP</text>
+  <text x="204" y="171" fill="#c0d4e4" font-family="Segoe UI,Arial,sans-serif" font-size="32">Iterative Density Peeling</text>
+  <text x="58" y="244" fill="#90e6d0" font-family="Segoe UI,Arial,sans-serif" font-size="20">archive</text>
+  <text x="153" y="244" fill="#68869f" font-family="Segoe UI,Arial,sans-serif" font-size="20">/</text>
+  <text x="178" y="244" fill="#add0ef" font-family="Segoe UI,Arial,sans-serif" font-size="20">specialist</text>
+  <text x="326" y="244" fill="#7896af" font-family="Segoe UI,Arial,sans-serif" font-size="18">Two complementary working points</text>
+</svg>
