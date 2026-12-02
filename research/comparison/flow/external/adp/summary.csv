@@ -1,0 +1,13 @@
+panel,task,variant,attempts,completed,mean_ari,mean_rare_iou,exact,rare_full
+all,binary,dedup,18,18,0.9965304117948075,0.9954653278537874,13,13
+all,binary,raw,18,0,,,0,0
+all,four_subtypes,dedup,18,18,0.7968086607144297,0.15724417839132884,0,0
+all,four_subtypes,raw,18,18,0.7968086607144297,0.15724417839132884,0,0
+new_acquisitions,binary,dedup,16,16,0.9960967132691585,0.9948984938355109,11,11
+new_acquisitions,binary,raw,16,0,,,0,0
+new_acquisitions,four_subtypes,dedup,16,16,0.8062114393446917,0.17689970069024494,0,0
+new_acquisitions,four_subtypes,raw,16,16,0.8062114393446917,0.17689970069024494,0,0
+new_donor,binary,dedup,6,6,0.9909469974105871,0.9875719215660063,4,4
+new_donor,binary,raw,6,0,,,0,0
+new_donor,four_subtypes,dedup,6,6,0.8645336162957368,0.4717325351739865,0,0
+new_donor,four_subtypes,raw,6,6,0.8645336162957368,0.4717325351739865,0,0

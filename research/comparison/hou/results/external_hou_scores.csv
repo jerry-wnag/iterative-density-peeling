@@ -1,0 +1,17 @@
+dataset,scaling,policy,idp_ari,idp_k,external_DBSCAN_DPC_ARI_published,spr_peels
+seeds,raw,archive,0.0,1,0.44,0
+seeds,raw,specialist,0.0,1,0.44,0
+seeds,zscore,archive,0.0,1,0.44,0
+seeds,zscore,specialist,0.0,1,0.44,0
+wine,raw,archive,0.0,1,0.28,0
+wine,raw,specialist,0.006098792415482016,2,0.28,1
+wine,zscore,archive,0.0,1,0.28,0
+wine,zscore,specialist,0.0,1,0.28,0
+heart,raw,archive,0.0,1,0.11,0
+heart,raw,specialist,0.0,1,0.11,0
+heart,zscore,archive,0.0,1,0.11,0
+heart,zscore,specialist,0.0,1,0.11,0
+banknote,raw,archive,0.008067386202049812,2,0.11,0
+banknote,raw,specialist,0.008067386202049812,2,0.11,0
+banknote,zscore,archive,0.003060489551502896,5,0.11,0
+banknote,zscore,specialist,0.003060489551502896,5,0.11,0

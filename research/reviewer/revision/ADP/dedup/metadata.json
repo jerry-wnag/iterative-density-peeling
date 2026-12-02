@@ -1,0 +1,16 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "sklearn": "1.8.0",
+  "dadapy_source": "947c05da90dfcffa8e642bf9ce4a238286ef2edc",
+  "fixtures_sha256": "16a348b0bcfc54b35e79984e4cec2ee5d411716de56a4aa92330eb2369dfd7a4",
+  "historical_grid_sha256": "8ba318b207580f759c540a83668b4dddc62abf25eda27a2234975c784ecf3015",
+  "workers": 3,
+  "sydney_sha256": "251444339693a9fedb37f8ded399d4ed6d044e2280b1ff0ea807b261cf18d318",
+  "shell_sha256": "2cddf103e524d05e279bc88ffddcbd27fd7ecc9e184bf7f26359761baaf216c7",
+  "deduplicate": true,
+  "statuses": {
+    "ok": 571
+  }
+}

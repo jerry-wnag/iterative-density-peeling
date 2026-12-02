@@ -1,0 +1,1540 @@
+{
+  "heldout": {
+    "rare_shell_connectivity": {
+      "max": 0.3306531372510335,
+      "median": 0.13175551502318714,
+      "min": 0.059355914177694806,
+      "n": 64,
+      "passed": 0
+    },
+    "shell_heldout.csv": {
+      "H_m16_s3_a1": {
+        "ari": 0.5214405436316394,
+        "coverage": 0.8124533008087201,
+        "exact": 0,
+        "n": 64,
+        "rare_full": 0,
+        "rare_iou": 0.0005787037037037037
+      },
+      "H_m4_s4_a0": {
+        "ari": 0.24054562160303028,
+        "coverage": 0.7810841227821054,
+        "exact": 0,
+        "n": 64,
+        "rare_full": 0,
+        "rare_iou": 0.019308234657499364
+      },
+      "O_m16_s8_x03": {
+        "ari": -0.10937992656885101,
+        "coverage": 0.4135938176187385,
+        "exact": 0,
+        "n": 64,
+        "rare_full": 0,
+        "rare_iou": 0.0
+      },
+      "O_m4_s4_x05": {
+        "ari": -0.05862028956907361,
+        "coverage": 0.6173472492697176,
+        "exact": 0,
+        "n": 64,
+        "rare_full": 0,
+        "rare_iou": 0.03398944006468677
+      },
+      "S_k10_e70_u4": {
+        "ari": 0.02991392449131113,
+        "coverage": 0.8587947467002056,
+        "exact": 0,
+        "n": 64,
+        "rare_full": 0,
+        "rare_iou": 0.12322076592188015
+      },
+      "S_k16_e50_u3": {
+        "ari": 0.002769408983125074,
+        "coverage": 0.9996507069539111,
+        "exact": 0,
+        "n": 64,
+        "rare_full": 0,
+        "rare_iou": 0.0
+      },
+      "archive": {
+        "ari": 0.04581272979773118,
+        "coverage": 1.0,
+        "exact": 0,
+        "n": 64,
+        "rare_full": 0,
+        "rare_iou": 0.0
+      },
+      "specialist": {
+        "ari": 0.6248895694329629,
+        "coverage": 1.0,
+        "exact": 0,
+        "n": 64,
+        "rare_full": 0,
+        "rare_iou": 0.09392172931235432
+      }
+    },
+    "sydney_heldout.csv": {
+      "H_m16_s3_a1": {
+        "ari": 0.7626911263443681,
+        "coverage": 0.9778520915559744,
+        "exact": 1,
+        "n": 12,
+        "rare_full": 6,
+        "rare_iou": 0.5461956521739131
+      },
+      "H_m4_s4_a0": {
+        "ari": 0.8485959721498393,
+        "coverage": 0.9788191214990593,
+        "exact": 1,
+        "n": 12,
+        "rare_full": 8,
+        "rare_iou": 0.8529202279202278
+      },
+      "O_m16_s8_x03": {
+        "ari": 0.09345823785654507,
+        "coverage": 0.4387474182281072,
+        "exact": 0,
+        "n": 12,
+        "rare_full": 0,
+        "rare_iou": 0.2271040321568303
+      },
+      "O_m4_s4_x05": {
+        "ari": 0.030958642437879023,
+        "coverage": 0.5349912813967849,
+        "exact": 0,
+        "n": 12,
+        "rare_full": 2,
+        "rare_iou": 0.3799631126495265
+      },
+      "S_k10_e70_u4": {
+        "ari": 0.15861730000648394,
+        "coverage": 0.9045080716940301,
+        "exact": 0,
+        "n": 12,
+        "rare_full": 2,
+        "rare_iou": 0.4283334938007303
+      },
+      "S_k16_e50_u3": {
+        "ari": 0.8934864694298573,
+        "coverage": 1.0,
+        "exact": 3,
+        "n": 12,
+        "rare_full": 6,
+        "rare_iou": 0.5642493638676845
+      },
+      "archive": {
+        "ari": 0.8856237276390345,
+        "coverage": 1.0,
+        "exact": 2,
+        "n": 12,
+        "rare_full": 8,
+        "rare_iou": 0.7222222222222222
+      },
+      "specialist": {
+        "ari": 0.8590831232931514,
+        "coverage": 1.0,
+        "exact": 1,
+        "n": 12,
+        "rare_full": 6,
+        "rare_iou": 0.7655774631246118
+      }
+    }
+  },
+  "historical": {
+    "grid": {
+      "H_m16_s3_a0": {
+        "cd4_ari": 0.9961723927655335,
+        "cd4_exact": 18,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.0,
+        "single_ok": 0,
+        "single_rate": 0.0
+      },
+      "H_m16_s3_a1": {
+        "cd4_ari": 0.9961723927655335,
+        "cd4_exact": 18,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.2773333333333333,
+        "single_ok": 61,
+        "single_rate": 0.16266666666666665
+      },
+      "H_m16_s4_a0": {
+        "cd4_ari": 0.9967779456496593,
+        "cd4_exact": 18,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.0,
+        "single_ok": 0,
+        "single_rate": 0.0
+      },
+      "H_m16_s4_a1": {
+        "cd4_ari": 0.9967779456496593,
+        "cd4_exact": 18,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.248,
+        "single_ok": 53,
+        "single_rate": 0.14133333333333334
+      },
+      "H_m16_s5_a0": {
+        "cd4_ari": 0.99780666442559,
+        "cd4_exact": 15,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.0,
+        "single_ok": 0,
+        "single_rate": 0.0
+      },
+      "H_m16_s5_a1": {
+        "cd4_ari": 0.99780666442559,
+        "cd4_exact": 15,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.21866666666666668,
+        "single_ok": 41,
+        "single_rate": 0.10933333333333334
+      },
+      "H_m16_s8_a0": {
+        "cd4_ari": 0.9944935912568649,
+        "cd4_exact": 13,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.0,
+        "single_ok": 0,
+        "single_rate": 0.0
+      },
+      "H_m16_s8_a1": {
+        "cd4_ari": 0.9944935912568649,
+        "cd4_exact": 13,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.17066666666666666,
+        "single_ok": 22,
+        "single_rate": 0.058666666666666666
+      },
+      "H_m4_s3_a0": {
+        "cd4_ari": 0.25570374013835273,
+        "cd4_exact": 1,
+        "iid_iou": 0.0537037037037037,
+        "regular_iou": 0.0,
+        "ring_iou": 0.02685185185185185,
+        "single_95_rate": 0.0,
+        "single_ok": 0,
+        "single_rate": 0.0
+      },
+      "H_m4_s3_a1": {
+        "cd4_ari": 0.25570374013835273,
+        "cd4_exact": 1,
+        "iid_iou": 0.0537037037037037,
+        "regular_iou": 0.0,
+        "ring_iou": 0.02685185185185185,
+        "single_95_rate": 0.192,
+        "single_ok": 6,
+        "single_rate": 0.016
+      },
+      "H_m4_s4_a0": {
+        "cd4_ari": 0.8676958863998686,
+        "cd4_exact": 12,
+        "iid_iou": 0.037037037037037035,
+        "regular_iou": 0.0,
+        "ring_iou": 0.018518518518518517,
+        "single_95_rate": 0.0,
+        "single_ok": 0,
+        "single_rate": 0.0
+      },
+      "H_m4_s4_a1": {
+        "cd4_ari": 0.8676958863998686,
+        "cd4_exact": 12,
+        "iid_iou": 0.037037037037037035,
+        "regular_iou": 0.0,
+        "ring_iou": 0.018518518518518517,
+        "single_95_rate": 0.17066666666666666,
+        "single_ok": 3,
+        "single_rate": 0.008
+      },
+      "H_m4_s5_a0": {
+        "cd4_ari": 0.9960990619773561,
+        "cd4_exact": 15,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.0,
+        "single_ok": 0,
+        "single_rate": 0.0
+      },
+      "H_m4_s5_a1": {
+        "cd4_ari": 0.9960990619773561,
+        "cd4_exact": 15,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.14133333333333334,
+        "single_ok": 6,
+        "single_rate": 0.016
+      },
+      "H_m4_s8_a0": {
+        "cd4_ari": 0.9967332842615259,
+        "cd4_exact": 13,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.0,
+        "single_ok": 0,
+        "single_rate": 0.0
+      },
+      "H_m4_s8_a1": {
+        "cd4_ari": 0.9967332842615259,
+        "cd4_exact": 13,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.13066666666666665,
+        "single_ok": 2,
+        "single_rate": 0.005333333333333333
+      },
+      "H_m8_s3_a0": {
+        "cd4_ari": 0.9901872893426853,
+        "cd4_exact": 16,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.0,
+        "single_ok": 0,
+        "single_rate": 0.0
+      },
+      "H_m8_s3_a1": {
+        "cd4_ari": 0.9901872893426853,
+        "cd4_exact": 16,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.224,
+        "single_ok": 17,
+        "single_rate": 0.04533333333333334
+      },
+      "H_m8_s4_a0": {
+        "cd4_ari": 0.9899698643457493,
+        "cd4_exact": 13,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.0,
+        "single_ok": 0,
+        "single_rate": 0.0
+      },
+      "H_m8_s4_a1": {
+        "cd4_ari": 0.9899698643457493,
+        "cd4_exact": 13,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.16533333333333333,
+        "single_ok": 14,
+        "single_rate": 0.037333333333333336
+      },
+      "H_m8_s5_a0": {
+        "cd4_ari": 0.9947698116593744,
+        "cd4_exact": 13,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.0,
+        "single_ok": 0,
+        "single_rate": 0.0
+      },
+      "H_m8_s5_a1": {
+        "cd4_ari": 0.9947698116593744,
+        "cd4_exact": 13,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.16,
+        "single_ok": 17,
+        "single_rate": 0.04533333333333334
+      },
+      "H_m8_s8_a0": {
+        "cd4_ari": 0.9970608745420895,
+        "cd4_exact": 13,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.0,
+        "single_ok": 0,
+        "single_rate": 0.0
+      },
+      "H_m8_s8_a1": {
+        "cd4_ari": 0.9970608745420895,
+        "cd4_exact": 13,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.12533333333333332,
+        "single_ok": 2,
+        "single_rate": 0.005333333333333333
+      },
+      "O_m16_s3_x03": {
+        "cd4_ari": 0.01323827245774457,
+        "cd4_exact": 0,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.13066666666666665,
+        "single_ok": 44,
+        "single_rate": 0.11733333333333333
+      },
+      "O_m16_s3_x05": {
+        "cd4_ari": 0.021809004324428276,
+        "cd4_exact": 0,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.14133333333333334,
+        "single_ok": 52,
+        "single_rate": 0.13866666666666666
+      },
+      "O_m16_s4_x03": {
+        "cd4_ari": 0.007534613824542914,
+        "cd4_exact": 0,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.144,
+        "single_ok": 52,
+        "single_rate": 0.13866666666666666
+      },
+      "O_m16_s4_x05": {
+        "cd4_ari": -0.000884544565078847,
+        "cd4_exact": 0,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.152,
+        "single_ok": 57,
+        "single_rate": 0.152
+      },
+      "O_m16_s5_x03": {
+        "cd4_ari": 0.013519610727787335,
+        "cd4_exact": 0,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.15466666666666667,
+        "single_ok": 56,
+        "single_rate": 0.14933333333333335
+      },
+      "O_m16_s5_x05": {
+        "cd4_ari": 0.018531887490781985,
+        "cd4_exact": 0,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.15733333333333333,
+        "single_ok": 59,
+        "single_rate": 0.15733333333333333
+      },
+      "O_m16_s8_x03": {
+        "cd4_ari": 0.001990611228662995,
+        "cd4_exact": 0,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.18666666666666668,
+        "single_ok": 70,
+        "single_rate": 0.18666666666666668
+      },
+      "O_m16_s8_x05": {
+        "cd4_ari": 0.006041298739250469,
+        "cd4_exact": 0,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.18133333333333335,
+        "single_ok": 68,
+        "single_rate": 0.18133333333333335
+      },
+      "O_m4_s3_x03": {
+        "cd4_ari": 0.0008899219613147872,
+        "cd4_exact": 0,
+        "iid_iou": 0.07777777777777778,
+        "regular_iou": 0.0,
+        "ring_iou": 0.03888888888888889,
+        "single_95_rate": 0.0,
+        "single_ok": 0,
+        "single_rate": 0.0
+      },
+      "O_m4_s3_x05": {
+        "cd4_ari": -0.00032331144924717116,
+        "cd4_exact": 0,
+        "iid_iou": 0.07777777777777778,
+        "regular_iou": 0.0,
+        "ring_iou": 0.03888888888888889,
+        "single_95_rate": 0.0,
+        "single_ok": 0,
+        "single_rate": 0.0
+      },
+      "O_m4_s4_x03": {
+        "cd4_ari": 0.002321046881879744,
+        "cd4_exact": 0,
+        "iid_iou": 0.0537037037037037,
+        "regular_iou": 0.0,
+        "ring_iou": 0.02685185185185185,
+        "single_95_rate": 0.005333333333333333,
+        "single_ok": 2,
+        "single_rate": 0.005333333333333333
+      },
+      "O_m4_s4_x05": {
+        "cd4_ari": 0.0023277880482163735,
+        "cd4_exact": 0,
+        "iid_iou": 0.0537037037037037,
+        "regular_iou": 0.0,
+        "ring_iou": 0.02685185185185185,
+        "single_95_rate": 0.005333333333333333,
+        "single_ok": 2,
+        "single_rate": 0.005333333333333333
+      },
+      "O_m4_s5_x03": {
+        "cd4_ari": 0.004994581462766384,
+        "cd4_exact": 0,
+        "iid_iou": 0.007407407407407407,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0037037037037037034,
+        "single_95_rate": 0.02666666666666667,
+        "single_ok": 10,
+        "single_rate": 0.02666666666666667
+      },
+      "O_m4_s5_x05": {
+        "cd4_ari": 0.004343419969820085,
+        "cd4_exact": 0,
+        "iid_iou": 0.007407407407407407,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0037037037037037034,
+        "single_95_rate": 0.029333333333333333,
+        "single_ok": 11,
+        "single_rate": 0.029333333333333333
+      },
+      "O_m4_s8_x03": {
+        "cd4_ari": 0.0029837638826569453,
+        "cd4_exact": 0,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.10133333333333333,
+        "single_ok": 38,
+        "single_rate": 0.10133333333333333
+      },
+      "O_m4_s8_x05": {
+        "cd4_ari": 0.004295693021974117,
+        "cd4_exact": 0,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.11466666666666667,
+        "single_ok": 43,
+        "single_rate": 0.11466666666666667
+      },
+      "O_m8_s3_x03": {
+        "cd4_ari": 0.004408631460784919,
+        "cd4_exact": 0,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.010666666666666666,
+        "single_ok": 3,
+        "single_rate": 0.008
+      },
+      "O_m8_s3_x05": {
+        "cd4_ari": 0.0051931038115516585,
+        "cd4_exact": 0,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.042666666666666665,
+        "single_ok": 15,
+        "single_rate": 0.04
+      },
+      "O_m8_s4_x03": {
+        "cd4_ari": 0.007998324893791774,
+        "cd4_exact": 0,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.037333333333333336,
+        "single_ok": 14,
+        "single_rate": 0.037333333333333336
+      },
+      "O_m8_s4_x05": {
+        "cd4_ari": 0.00698947795809517,
+        "cd4_exact": 0,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.06933333333333333,
+        "single_ok": 26,
+        "single_rate": 0.06933333333333333
+      },
+      "O_m8_s5_x03": {
+        "cd4_ari": 0.00699831595693592,
+        "cd4_exact": 0,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.05333333333333334,
+        "single_ok": 20,
+        "single_rate": 0.05333333333333334
+      },
+      "O_m8_s5_x05": {
+        "cd4_ari": 0.006032889786318648,
+        "cd4_exact": 0,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.08,
+        "single_ok": 30,
+        "single_rate": 0.08
+      },
+      "O_m8_s8_x03": {
+        "cd4_ari": 0.003059141336149305,
+        "cd4_exact": 0,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.12266666666666666,
+        "single_ok": 46,
+        "single_rate": 0.12266666666666666
+      },
+      "O_m8_s8_x05": {
+        "cd4_ari": 0.00581761432512978,
+        "cd4_exact": 0,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.13333333333333333,
+        "single_ok": 50,
+        "single_rate": 0.13333333333333333
+      },
+      "S_k10_e50_u3": {
+        "cd4_ari": 0.8649969125878699,
+        "cd4_exact": 13,
+        "iid_iou": 0.0013838013838013837,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0006919006919006919,
+        "single_95_rate": 0.7466666666666667,
+        "single_ok": 271,
+        "single_rate": 0.7226666666666667
+      },
+      "S_k10_e50_u4": {
+        "cd4_ari": 0.8649969125878699,
+        "cd4_exact": 13,
+        "iid_iou": 0.0013838013838013837,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0006919006919006919,
+        "single_95_rate": 0.7466666666666667,
+        "single_ok": 271,
+        "single_rate": 0.7226666666666667
+      },
+      "S_k10_e70_u3": {
+        "cd4_ari": 0.01816833840095661,
+        "cd4_exact": 0,
+        "iid_iou": 0.14758464650463787,
+        "regular_iou": 0.0813949013949014,
+        "ring_iou": 0.11448977394976964,
+        "single_95_rate": 0.19466666666666665,
+        "single_ok": 69,
+        "single_rate": 0.184
+      },
+      "S_k10_e70_u4": {
+        "cd4_ari": 0.0128704783149106,
+        "cd4_exact": 0,
+        "iid_iou": 0.14282165867425867,
+        "regular_iou": 0.07542087542087542,
+        "ring_iou": 0.10912126704756706,
+        "single_95_rate": 0.18133333333333335,
+        "single_ok": 65,
+        "single_rate": 0.17333333333333334
+      },
+      "S_k10_e85_u3": {
+        "cd4_ari": 0.015799617080945304,
+        "cd4_exact": 0,
+        "iid_iou": 0.09594573908299399,
+        "regular_iou": 0.0,
+        "ring_iou": 0.047972869541496994,
+        "single_95_rate": 0.005333333333333333,
+        "single_ok": 2,
+        "single_rate": 0.005333333333333333
+      },
+      "S_k10_e85_u4": {
+        "cd4_ari": 0.02151089593290205,
+        "cd4_exact": 0,
+        "iid_iou": 0.049517136501477155,
+        "regular_iou": 0.0,
+        "ring_iou": 0.024758568250738577,
+        "single_95_rate": 0.0026666666666666666,
+        "single_ok": 1,
+        "single_rate": 0.0026666666666666666
+      },
+      "S_k16_e50_u3": {
+        "cd4_ari": 0.8994467390051347,
+        "cd4_exact": 20,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.9386666666666666,
+        "single_ok": 351,
+        "single_rate": 0.936
+      },
+      "S_k16_e50_u4": {
+        "cd4_ari": 0.8994467390051347,
+        "cd4_exact": 20,
+        "iid_iou": 0.0,
+        "regular_iou": 0.0,
+        "ring_iou": 0.0,
+        "single_95_rate": 0.9386666666666666,
+        "single_ok": 351,
+        "single_rate": 0.936
+      },
+      "S_k16_e70_u3": {
+        "cd4_ari": 0.5406192060648123,
+        "cd4_exact": 0,
+        "iid_iou": 0.1215122424869827,
+        "regular_iou": 0.07506824122833455,
+        "ring_iou": 0.09829024185765863,
+        "single_95_rate": 0.432,
+        "single_ok": 145,
+        "single_rate": 0.38666666666666666
+      },
+      "S_k16_e70_u4": {
+        "cd4_ari": 0.26651206858573256,
+        "cd4_exact": 0,
+        "iid_iou": 0.11303093447444429,
+        "regular_iou": 0.05174940346508974,
+        "ring_iou": 0.08239016896976702,
+        "single_95_rate": 0.416,
+        "single_ok": 142,
+        "single_rate": 0.37866666666666665
+      },
+      "S_k16_e85_u3": {
+        "cd4_ari": 0.014329155146891176,
+        "cd4_exact": 0,
+        "iid_iou": 0.12436205177691245,
+        "regular_iou": 0.01746031746031746,
+        "ring_iou": 0.07091118461861495,
+        "single_95_rate": 0.13066666666666665,
+        "single_ok": 45,
+        "single_rate": 0.12
+      },
+      "S_k16_e85_u4": {
+        "cd4_ari": 0.02211380596858153,
+        "cd4_exact": 0,
+        "iid_iou": 0.06737030570621902,
+        "regular_iou": 0.0,
+        "ring_iou": 0.03368515285310951,
+        "single_95_rate": 0.10666666666666667,
+        "single_ok": 36,
+        "single_rate": 0.096
+      },
+      "S_k4_e50_u3": {
+        "cd4_ari": 0.18761761155809484,
+        "cd4_exact": 0,
+        "iid_iou": 0.09452404170983021,
+        "regular_iou": 0.010425394590154315,
+        "ring_iou": 0.05247471814999226,
+        "single_95_rate": 0.11733333333333333,
+        "single_ok": 44,
+        "single_rate": 0.11733333333333333
+      },
+      "S_k4_e50_u4": {
+        "cd4_ari": 0.17481406449129383,
+        "cd4_exact": 0,
+        "iid_iou": 0.0956998925791225,
+        "regular_iou": 0.012134796299556026,
+        "ring_iou": 0.05391734443933925,
+        "single_95_rate": 0.11733333333333333,
+        "single_ok": 44,
+        "single_rate": 0.11733333333333333
+      },
+      "S_k4_e70_u3": {
+        "cd4_ari": 0.0041792045387760894,
+        "cd4_exact": 0,
+        "iid_iou": 0.23055027617721116,
+        "regular_iou": 0.08402301402301403,
+        "ring_iou": 0.1572866451001126,
+        "single_95_rate": 0.008,
+        "single_ok": 3,
+        "single_rate": 0.008
+      },
+      "S_k4_e70_u4": {
+        "cd4_ari": 0.004491868934976227,
+        "cd4_exact": 0,
+        "iid_iou": 0.18680920930920933,
+        "regular_iou": 0.0171014171014171,
+        "ring_iou": 0.1019553132053132,
+        "single_95_rate": 0.0026666666666666666,
+        "single_ok": 1,
+        "single_rate": 0.0026666666666666666
+      },
+      "S_k4_e85_u3": {
+        "cd4_ari": 0.0008891651785477773,
+        "cd4_exact": 0,
+        "iid_iou": 0.09417179407375485,
+        "regular_iou": 0.0,
+        "ring_iou": 0.047085897036877426,
+        "single_95_rate": 0.0,
+        "single_ok": 0,
+        "single_rate": 0.0
+      },
+      "S_k4_e85_u4": {
+        "cd4_ari": -0.0018191739250574635,
+        "cd4_exact": 0,
+        "iid_iou": 0.018661686896981014,
+        "regular_iou": 0.0,
+        "ring_iou": 0.009330843448490507,
+        "single_95_rate": 0.0,
+        "single_ok": 0,
+        "single_rate": 0.0
+      },
+      "S_k6_e50_u3": {
+        "cd4_ari": 0.8195636247554994,
+        "cd4_exact": 0,
+        "iid_iou": 0.05043989826412043,
+        "regular_iou": 0.0017094017094017094,
+        "ring_iou": 0.02607464998676107,
+        "single_95_rate": 0.37866666666666665,
+        "single_ok": 129,
+        "single_rate": 0.344
+      },
+      "S_k6_e50_u4": {
+        "cd4_ari": 0.8017821439299856,
+        "cd4_exact": 0,
+        "iid_iou": 0.058410149782882434,
+        "regular_iou": 0.0017094017094017094,
+        "ring_iou": 0.03005977574614207,
+        "single_95_rate": 0.3626666666666667,
+        "single_ok": 125,
+        "single_rate": 0.3333333333333333
+      },
+      "S_k6_e70_u3": {
+        "cd4_ari": 0.00659073111743442,
+        "cd4_exact": 0,
+        "iid_iou": 0.2239710551268859,
+        "regular_iou": 0.04363636363636364,
+        "ring_iou": 0.13380370938162475,
+        "single_95_rate": 0.050666666666666665,
+        "single_ok": 18,
+        "single_rate": 0.048
+      },
+      "S_k6_e70_u4": {
+        "cd4_ari": 0.00634667248598241,
+        "cd4_exact": 0,
+        "iid_iou": 0.21498126133317053,
+        "regular_iou": 0.05469562158821311,
+        "ring_iou": 0.1348384414606918,
+        "single_95_rate": 0.048,
+        "single_ok": 18,
+        "single_rate": 0.048
+      },
+      "S_k6_e85_u3": {
+        "cd4_ari": 0.007899168451990865,
+        "cd4_exact": 0,
+        "iid_iou": 0.18055559545755623,
+        "regular_iou": 0.0,
+        "ring_iou": 0.09027779772877811,
+        "single_95_rate": 0.0,
+        "single_ok": 0,
+        "single_rate": 0.0
+      },
+      "S_k6_e85_u4": {
+        "cd4_ari": 0.006248998024241526,
+        "cd4_exact": 0,
+        "iid_iou": 0.05177193177193177,
+        "regular_iou": 0.0,
+        "ring_iou": 0.025885965885965884,
+        "single_95_rate": 0.0,
+        "single_ok": 0,
+        "single_rate": 0.0
+      },
+      "archive": {
+        "cd4_ari": 0.866052281327239,
+        "cd4_exact": 21,
+        "iid_iou": 0.0,
+        "regular_iou": 0.937037037037037,
+        "ring_iou": 0.4685185185185185,
+        "single_95_rate": 0.984,
+        "single_ok": 369,
+        "single_rate": 0.984
+      },
+      "specialist": {
+        "cd4_ari": 0.9864847000395661,
+        "cd4_exact": 4,
+        "iid_iou": 0.6753220611916264,
+        "regular_iou": 0.937037037037037,
+        "ring_iou": 0.8061795491143318,
+        "single_95_rate": 0.5733333333333334,
+        "single_ok": 215,
+        "single_rate": 0.5733333333333334
+      }
+    },
+    "pareto": {
+      "single_95_rate": {
+        "competitors_dominated": {
+          "archive": 72,
+          "specialist": 68
+        },
+        "front": [
+          "archive",
+          "specialist"
+        ]
+      },
+      "single_rate": {
+        "competitors_dominated": {
+          "archive": 72,
+          "specialist": 68
+        },
+        "front": [
+          "archive",
+          "specialist"
+        ]
+      }
+    }
+  },
+  "real": {
+    "flow_binary": {
+      "fixed": {
+        "H_m4_s4_a0": {
+          "ari": 0.8847936489982333,
+          "coverage": 0.9568777901785714,
+          "exact": 14,
+          "n": 35,
+          "rare_full": 18,
+          "rare_iou": 0.939111035279427
+        },
+        "H_m4_s5_a1": {
+          "ari": 0.9955524596096211,
+          "coverage": 0.9989955357142857,
+          "exact": 18,
+          "n": 35,
+          "rare_full": 23,
+          "rare_iou": 0.9978508528784571
+        },
+        "archive": {
+          "ari": 0.8566162411376335,
+          "coverage": 1.0,
+          "exact": 25,
+          "n": 35,
+          "rare_full": 25,
+          "rare_iou": 0.8566861928123345
+        },
+        "specialist": {
+          "ari": 0.985543979357553,
+          "coverage": 1.0,
+          "exact": 5,
+          "n": 35,
+          "rare_full": 10,
+          "rare_iou": 0.9916257962555745
+        }
+      },
+      "hdbscan_grid_max_mean_rare_iou": 0.9990472253915564,
+      "hdbscan_grid_max_rare_full": 25,
+      "specialist_vs_H_A": {
+        "losses": 19,
+        "ties": 8,
+        "wins": 8
+      }
+    },
+    "flow_binary_historical": {
+      "fixed": {
+        "H_m4_s4_a0": {
+          "ari": 0.8676958863998686,
+          "coverage": 0.9501139322916666,
+          "exact": 12,
+          "n": 30,
+          "rare_full": 15,
+          "rare_iou": 0.9300498310144039
+        },
+        "H_m4_s5_a1": {
+          "ari": 0.9960990619773561,
+          "coverage": 0.9990885416666667,
+          "exact": 15,
+          "n": 30,
+          "rare_full": 20,
+          "rare_iou": 0.997886658682109
+        },
+        "archive": {
+          "ari": 0.866052281327239,
+          "coverage": 1.0,
+          "exact": 21,
+          "n": 30,
+          "rare_full": 21,
+          "rare_iou": 0.8661338916143902
+        },
+        "specialist": {
+          "ari": 0.9864847000395661,
+          "coverage": 1.0,
+          "exact": 4,
+          "n": 30,
+          "rare_full": 7,
+          "rare_iou": 0.9922152689281524
+        }
+      },
+      "hdbscan_grid_max_mean_rare_iou": 0.9992824266140582,
+      "hdbscan_grid_max_rare_full": 21,
+      "specialist_vs_H_A": {
+        "losses": 17,
+        "ties": 6,
+        "wins": 7
+      }
+    },
+    "flow_binary_new": {
+      "fixed": {
+        "H_m4_s4_a0": {
+          "ari": 0.9873802245884213,
+          "coverage": 0.9974609375,
+          "exact": 2,
+          "n": 5,
+          "rare_full": 3,
+          "rare_iou": 0.9934782608695653
+        },
+        "H_m4_s5_a1": {
+          "ari": 0.9922728454032104,
+          "coverage": 0.9984375,
+          "exact": 3,
+          "n": 5,
+          "rare_full": 3,
+          "rare_iou": 0.9976360180565456
+        },
+        "archive": {
+          "ari": 0.8,
+          "coverage": 1.0,
+          "exact": 4,
+          "n": 5,
+          "rare_full": 4,
+          "rare_iou": 0.8
+        },
+        "specialist": {
+          "ari": 0.9798996552654738,
+          "coverage": 1.0,
+          "exact": 1,
+          "n": 5,
+          "rare_full": 3,
+          "rare_iou": 0.9880889602201078
+        }
+      },
+      "hdbscan_grid_max_mean_rare_iou": 0.9992753623188406,
+      "hdbscan_grid_max_rare_full": 4,
+      "specialist_vs_H_A": {
+        "losses": 2,
+        "ties": 2,
+        "wins": 1
+      }
+    },
+    "flow_subtype": {
+      "fixed": {
+        "H_m4_s4_a0": {
+          "ari": 0.00758850357634176,
+          "coverage": 0.6289349724264706,
+          "exact": 0,
+          "n": 17,
+          "rare_full": 0,
+          "rare_iou": 0.0771581359816654
+        },
+        "H_m4_s5_a1": {
+          "ari": 0.024305515111879533,
+          "coverage": 0.9570886948529411,
+          "exact": 0,
+          "n": 17,
+          "rare_full": 0,
+          "rare_iou": 0.0
+        },
+        "archive": {
+          "ari": 0.0,
+          "coverage": 1.0,
+          "exact": 0,
+          "n": 17,
+          "rare_full": 0,
+          "rare_iou": 0.0
+        },
+        "specialist": {
+          "ari": 0.0006635001523503984,
+          "coverage": 1.0,
+          "exact": 0,
+          "n": 17,
+          "rare_full": 0,
+          "rare_iou": 0.08282403870639164
+        }
+      },
+      "hdbscan_grid_max_mean_rare_iou": 0.12330871742636447,
+      "hdbscan_grid_max_rare_full": 0,
+      "specialist_vs_H_A": {
+        "losses": 4,
+        "ties": 9,
+        "wins": 4
+      }
+    },
+    "flow_subtype_historical": {
+      "fixed": {
+        "H_m4_s4_a0": {
+          "ari": 0.00890963926974177,
+          "coverage": 0.6474609375,
+          "exact": 0,
+          "n": 10,
+          "rare_full": 0,
+          "rare_iou": 0.09545454545454546
+        },
+        "H_m4_s5_a1": {
+          "ari": 0.02088610617045266,
+          "coverage": 0.964892578125,
+          "exact": 0,
+          "n": 10,
+          "rare_full": 0,
+          "rare_iou": 0.0
+        },
+        "archive": {
+          "ari": 0.0,
+          "coverage": 1.0,
+          "exact": 0,
+          "n": 10,
+          "rare_full": 0,
+          "rare_iou": 0.0
+        },
+        "specialist": {
+          "ari": 0.0007881158770894127,
+          "coverage": 1.0,
+          "exact": 0,
+          "n": 10,
+          "rare_full": 0,
+          "rare_iou": 0.06580086580086579
+        }
+      },
+      "hdbscan_grid_max_mean_rare_iou": 0.1739105339105339,
+      "hdbscan_grid_max_rare_full": 0,
+      "specialist_vs_H_A": {
+        "losses": 3,
+        "ties": 4,
+        "wins": 3
+      }
+    },
+    "flow_subtype_new": {
+      "fixed": {
+        "H_m4_s4_a0": {
+          "ari": 0.005701166871484603,
+          "coverage": 0.6024693080357143,
+          "exact": 0,
+          "n": 7,
+          "rare_full": 0,
+          "rare_iou": 0.05102040816326531
+        },
+        "H_m4_s5_a1": {
+          "ari": 0.02919038502820363,
+          "coverage": 0.9459402901785714,
+          "exact": 0,
+          "n": 7,
+          "rare_full": 0,
+          "rare_iou": 0.0
+        },
+        "archive": {
+          "ari": 0.0,
+          "coverage": 1.0,
+          "exact": 0,
+          "n": 7,
+          "rare_full": 0,
+          "rare_iou": 0.0
+        },
+        "specialist": {
+          "ari": 0.0004854776884375208,
+          "coverage": 1.0,
+          "exact": 0,
+          "n": 7,
+          "rare_full": 0,
+          "rare_iou": 0.10714285714285714
+        }
+      },
+      "hdbscan_grid_max_mean_rare_iou": 0.05102040816326531,
+      "hdbscan_grid_max_rare_full": 0,
+      "specialist_vs_H_A": {
+        "losses": 1,
+        "ties": 5,
+        "wins": 1
+      }
+    },
+    "sydney_development": {
+      "fixed": {
+        "H_m4_s4_a0": {
+          "ari": 0.7505677443594352,
+          "coverage": 0.9790222384119399,
+          "exact": 0,
+          "n": 3,
+          "rare_full": 2,
+          "rare_iou": 0.9530516431924884
+        },
+        "H_m4_s5_a1": {
+          "ari": 0.7507517930746346,
+          "coverage": 0.9748257135915576,
+          "exact": 0,
+          "n": 3,
+          "rare_full": 2,
+          "rare_iou": 0.9530516431924884
+        },
+        "archive": {
+          "ari": 0.9962592266228681,
+          "coverage": 1.0,
+          "exact": 1,
+          "n": 3,
+          "rare_full": 3,
+          "rare_iou": 1.0
+        },
+        "specialist": {
+          "ari": 0.9645859381561025,
+          "coverage": 1.0,
+          "exact": 0,
+          "n": 3,
+          "rare_full": 2,
+          "rare_iou": 0.9530516431924884
+        }
+      },
+      "hdbscan_grid_max_mean_rare_iou": 1.0,
+      "hdbscan_grid_max_rare_full": 3,
+      "specialist_vs_H_A": {
+        "losses": 0,
+        "ties": 3,
+        "wins": 0
+      }
+    },
+    "sydney_heldout": {
+      "fixed": {
+        "H_m4_s4_a0": {
+          "ari": 0.8485959721498393,
+          "coverage": 0.9788191214990593,
+          "exact": 1,
+          "n": 12,
+          "rare_full": 8,
+          "rare_iou": 0.8529202279202278
+        },
+        "H_m4_s5_a1": {
+          "ari": 0.8750620599268258,
+          "coverage": 0.9809080527125684,
+          "exact": 2,
+          "n": 12,
+          "rare_full": 7,
+          "rare_iou": 0.8340206995098299
+        },
+        "archive": {
+          "ari": 0.8856237276390345,
+          "coverage": 1.0,
+          "exact": 2,
+          "n": 12,
+          "rare_full": 8,
+          "rare_iou": 0.7222222222222222
+        },
+        "specialist": {
+          "ari": 0.8590831232931514,
+          "coverage": 1.0,
+          "exact": 1,
+          "n": 12,
+          "rare_full": 6,
+          "rare_iou": 0.7655774631246118
+        }
+      },
+      "hdbscan_grid_max_mean_rare_iou": 0.8529202279202278,
+      "hdbscan_grid_max_rare_full": 9,
+      "specialist_vs_H_A": {
+        "losses": 5,
+        "ties": 6,
+        "wins": 1
+      }
+    },
+    "sydney_original": {
+      "fixed": {
+        "H_m4_s4_a0": {
+          "ari": 0.8289903265917585,
+          "coverage": 0.9788597448816353,
+          "exact": 1,
+          "n": 15,
+          "rare_full": 10,
+          "rare_iou": 0.87294651097468
+        },
+        "H_m4_s5_a1": {
+          "ari": 0.8502000065563876,
+          "coverage": 0.9796915848883663,
+          "exact": 2,
+          "n": 15,
+          "rare_full": 9,
+          "rare_iou": 0.8578268882463616
+        },
+        "archive": {
+          "ari": 0.9077508274358012,
+          "coverage": 1.0,
+          "exact": 3,
+          "n": 15,
+          "rare_full": 11,
+          "rare_iou": 0.7777777777777778
+        },
+        "specialist": {
+          "ari": 0.8801836862657416,
+          "coverage": 1.0,
+          "exact": 1,
+          "n": 15,
+          "rare_full": 8,
+          "rare_iou": 0.803072299138187
+        }
+      },
+      "hdbscan_grid_max_mean_rare_iou": 0.87294651097468,
+      "hdbscan_grid_max_rare_full": 11,
+      "specialist_vs_H_A": {
+        "losses": 5,
+        "ties": 9,
+        "wins": 1
+      }
+    },
+    "sydney_thin": {
+      "fixed": {
+        "H_m4_s4_a0": {
+          "ari": 0.773267494990956,
+          "coverage": 0.9752775756046764,
+          "exact": 2,
+          "n": 30,
+          "rare_full": 26,
+          "rare_iou": 0.9354166666666667
+        },
+        "H_m4_s5_a1": {
+          "ari": 0.7868048415934675,
+          "coverage": 0.9769362333898857,
+          "exact": 3,
+          "n": 30,
+          "rare_full": 19,
+          "rare_iou": 0.6625
+        },
+        "archive": {
+          "ari": 0.8891607246748472,
+          "coverage": 1.0,
+          "exact": 8,
+          "n": 30,
+          "rare_full": 22,
+          "rare_iou": 0.7333333333333333
+        },
+        "specialist": {
+          "ari": 0.892646490563894,
+          "coverage": 1.0,
+          "exact": 3,
+          "n": 30,
+          "rare_full": 27,
+          "rare_iou": 0.94375
+        }
+      },
+      "hdbscan_grid_max_mean_rare_iou": 0.9354166666666667,
+      "hdbscan_grid_max_rare_full": 26,
+      "scan_level_paired_means": {
+        "00000": 0.0,
+        "03725": 0.0,
+        "03983": 0.0,
+        "04043": -0.10416666666666667,
+        "04093": 0.0,
+        "04868": -0.2916666666666667,
+        "05563": 0.14583333333333334,
+        "06123": 0.0,
+        "06783": 0.0,
+        "07041": 0.3333333333333333
+      },
+      "source_scan_wins_ties_losses": {
+        "losses": 2,
+        "ties": 6,
+        "wins": 2
+      },
+      "specialist_vs_H_A": {
+        "losses": 2,
+        "ties": 25,
+        "wins": 3
+      }
+    },
+    "thin_16": {
+      "fixed": {
+        "H_m4_s4_a0": {
+          "ari": 0.8082288137187976,
+          "coverage": 0.9831470990729642,
+          "exact": 1,
+          "n": 10,
+          "rare_full": 8,
+          "rare_iou": 0.91875
+        },
+        "H_m4_s5_a1": {
+          "ari": 0.813411478187762,
+          "coverage": 0.9802089617821201,
+          "exact": 2,
+          "n": 10,
+          "rare_full": 10,
+          "rare_iou": 1.0
+        },
+        "archive": {
+          "ari": 0.9229846860721223,
+          "coverage": 1.0,
+          "exact": 3,
+          "n": 10,
+          "rare_full": 9,
+          "rare_iou": 0.9
+        },
+        "specialist": {
+          "ari": 0.8928780048298011,
+          "coverage": 1.0,
+          "exact": 1,
+          "n": 10,
+          "rare_full": 7,
+          "rare_iou": 0.83125
+        }
+      },
+      "hdbscan_grid_max_mean_rare_iou": 1.0,
+      "hdbscan_grid_max_rare_full": 10,
+      "specialist_vs_H_A": {
+        "losses": 2,
+        "ties": 7,
+        "wins": 1
+      }
+    },
+    "thin_4": {
+      "fixed": {
+        "H_m4_s4_a0": {
+          "ari": 0.7069354043020262,
+          "coverage": 0.9608158368431805,
+          "exact": 0,
+          "n": 10,
+          "rare_full": 9,
+          "rare_iou": 0.9
+        },
+        "H_m4_s5_a1": {
+          "ari": 0.7343865617396975,
+          "coverage": 0.9704843241147154,
+          "exact": 0,
+          "n": 10,
+          "rare_full": 0,
+          "rare_iou": 0.0
+        },
+        "archive": {
+          "ari": 0.9222008957828599,
+          "coverage": 1.0,
+          "exact": 3,
+          "n": 10,
+          "rare_full": 6,
+          "rare_iou": 0.6
+        },
+        "specialist": {
+          "ari": 0.8923287647153597,
+          "coverage": 1.0,
+          "exact": 1,
+          "n": 10,
+          "rare_full": 10,
+          "rare_iou": 1.0
+        }
+      },
+      "hdbscan_grid_max_mean_rare_iou": 0.9,
+      "hdbscan_grid_max_rare_full": 9,
+      "specialist_vs_H_A": {
+        "losses": 0,
+        "ties": 9,
+        "wins": 1
+      }
+    },
+    "thin_8": {
+      "fixed": {
+        "H_m4_s4_a0": {
+          "ari": 0.8046382669520442,
+          "coverage": 0.9818697908978844,
+          "exact": 1,
+          "n": 10,
+          "rare_full": 9,
+          "rare_iou": 0.9875
+        },
+        "H_m4_s5_a1": {
+          "ari": 0.8126164848529429,
+          "coverage": 0.9801154142728217,
+          "exact": 1,
+          "n": 10,
+          "rare_full": 9,
+          "rare_iou": 0.9875
+        },
+        "archive": {
+          "ari": 0.8222965921695595,
+          "coverage": 1.0,
+          "exact": 2,
+          "n": 10,
+          "rare_full": 7,
+          "rare_iou": 0.7
+        },
+        "specialist": {
+          "ari": 0.8927327021465212,
+          "coverage": 1.0,
+          "exact": 1,
+          "n": 10,
+          "rare_full": 10,
+          "rare_iou": 1.0
+        }
+      },
+      "hdbscan_grid_max_mean_rare_iou": 0.9875,
+      "hdbscan_grid_max_rare_full": 9,
+      "specialist_vs_H_A": {
+        "losses": 0,
+        "ties": 9,
+        "wins": 1
+      }
+    },
+    "timing_median_ms": {
+      "H_m4_s4_a0": 33.44634299998,
+      "H_m4_s5_a1": 31.488690000060103,
+      "archive": 138.85509949994906,
+      "specialist": 190.1344185000084
+    },
+    "timing_median_paired_ratio_archive_over_H_m4_s4_a0": 3.8844330721227776,
+    "timing_median_paired_ratio_archive_over_H_m4_s5_a1": 4.269595341199341,
+    "timing_median_paired_ratio_specialist_over_H_m4_s4_a0": 5.89420545718489,
+    "timing_median_paired_ratio_specialist_over_H_m4_s5_a1": 5.743319494348554
+  },
+  "supporting": {
+    "earlier_fixed_partition_ablation": {
+      "all": {
+        "n": 970,
+        "no_refit": 709,
+        "paired": {
+          "losses": 12,
+          "ties": 944,
+          "wins": 14
+        },
+        "refit": 711
+      },
+      "six_regular": {
+        "n": 15,
+        "no_refit": 0,
+        "paired": {
+          "losses": 0,
+          "ties": 1,
+          "wins": 14
+        },
+        "refit": 14
+      }
+    },
+    "historical_targets": {
+      "archive": {
+        "ari": 0.7621203776074197,
+        "exact": 506,
+        "n": 785,
+        "rare_iou": 0.6928343949044586
+      },
+      "specialist": {
+        "ari": 0.9260436460855693,
+        "exact": 502,
+        "n": 785,
+        "rare_iou": 0.8212555716000052
+      }
+    },
+    "specialist_stability": {
+      "n": 90,
+      "order_same": 87,
+      "seed_same": 88
+    }
+  }
+}

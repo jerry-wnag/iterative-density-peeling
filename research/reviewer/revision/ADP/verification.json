@@ -1,0 +1,7 @@
+{
+  "raw_success": 544,
+  "dedup_success": 571,
+  "same_label_hash_on_complete_inputs": 544,
+  "raw_failed_with_duplicates": 27,
+  "nonmissing_predictions_rescored": 1115
+}

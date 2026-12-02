@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "idp-spr-integrated"
+version = "0.3.0"
+description = "Geometric clustering with recursive density partition, MST separation and majority peeling"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy"]
+readme = "README.md"
+
+[tool.setuptools]
+packages = ["idp"]

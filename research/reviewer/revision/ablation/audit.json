@@ -1,0 +1,16 @@
+{
+  "inputs": 1614,
+  "fitted_partitions": 6456,
+  "unchanged_root_pairs": 3228,
+  "baseline_partitions_equal_archive": 3228,
+  "baseline_labels_equal_archive": 2061766,
+  "fixtures_sha256": "16a348b0bcfc54b35e79984e4cec2ee5d411716de56a4aa92330eb2369dfd7a4",
+  "source_sha256": {
+    "__init__.py": "30251156cd4f10c231580422bc0230639cba23f0be2497fad5ef9f655567a330",
+    "common.py": "474043d6d2f80d38dc9704d8c200716236445555ca32fbc49e96b9d85528a232",
+    "density.py": "cf243bf2ae93f896be87fa10e93d418252b850bd97bcd0905ff8e5d6b36541d0",
+    "majority.py": "8d1fb7d21e46cb4068668ca8e320d8d1934d52363d93225135fe73948455e584",
+    "model.py": "8972e158744ea8cce22f336da6282a96e8f7823e345b60f068417f33dbf27237",
+    "spatial.py": "5a7bcdd90eafbcba02830af2b2ed54577fceb3ae7e1032a09184d6931ae467b2"
+  }
+}

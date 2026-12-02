@@ -8,9 +8,10 @@
 
 面向密度不平衡点云中的稀有几何结构筛查：先寻找可重复的密度分层，再检验空间间隙；当严格多数主干满足几何证书时，将其剥离，在余集上重新估计邻域和分区。
 
-[算法概览](docs/algorithm.md) · [技术审核稿](docs/review/IDP_0.3.0_technical_review.docx) · [来源清单](docs/provenance.json) · [导入状态](docs/import-status.md)
+[快速开始](#快速开始) · [算法概览](docs/algorithm.md) · [复现指南](docs/reproducing.md) · [技术审核稿](docs/review/IDP_0.3.0_technical_review.docx) · [来源与验证](docs/import-status.md)
 
-**当前归档状态：项目说明与技术审核稿已整理，冻结源码及复现资料尚待导入。此提交不能安装或运行 IDP。**
+**冻结实现 0.3.0 · Python ≥ 3.10 · NumPy + SciPy**  
+两个工作点分别保留。核心源文件与审稿补充包、最新对照复核包中的三处副本逐字节一致。
 
 ## 两个互补工作点
 
@@ -27,36 +28,67 @@
 2. **空间补判**：在原坐标的欧氏最小生成树上，检查桥长与两侧内部尺度。
 3. **多数主干剥离**：在证书成立时提交主干，从余集自身重新计算邻域与分区。
 
-算法定义与接口说明来自归档审核稿；它们不替代冻结实现的字节级核对。
+核心位于 [`idp/`](idp/)，默认使用 `archive`，通过参数选择 `specialist`。本次整理未修改核心公式或执行逻辑。
 
-## 阅读与运行
+## 快速开始
 
-目前可阅读[技术审核稿](docs/review/IDP_0.3.0_technical_review.docx)和[算法概览](docs/algorithm.md)。审核稿描述的接口为 `idp.fit` 与 `idp.fit_predict`，通过 `policy` 选择 `archive` 或 `specialist`。
+在仓库根目录安装：
 
-冻结源码、依赖声明、复现脚本和测试输入取得并核验后，再补充安装与运行命令。当前没有发布 Python 安装包，也没有创建版本发布或通过运行测试的标记。
+```bash
+python -m pip install .
+python examples/quickstart.py
+```
+
+```python
+import numpy as np
+from idp import fit, fit_predict
+
+square = np.array([[0., 0.], [0., 1.], [1., 0.], [1., 1.]])
+X = np.vstack((square, square + [12., 0.]))
+labels = fit_predict(X, seed=42)  # 默认 archive
+result = fit(X, seed=42, policy="specialist")
+print(result.labels)
+print(result.stats.residual_refits)
+```
+
+`X` 为有限实数矩阵，返回标签保持输入行顺序。`fit` 同时返回本次计算统计，`use_spr=False` 可用于关闭多数剥离的计算消融。安装包名为 `idp-spr-integrated`，导入模块名为 `idp`。
+
+## 验证与复现
+
+```bash
+python scripts/verify_sources.py
+python -m unittest discover -s tests -v
+python research/reviewer/reproduce.py --output manuscript_scores.json
+python research/reviewer/check_shell_geometry.py
+```
+
+审稿分数重聚合仅需 Python 标准库；几何检查和正常拟合需要 NumPy、SciPy。六层环配对消融与残差机制追踪的完整命令见[复现指南](docs/reproducing.md)。
+
+本次实际验证包括：15 个六层环的 60 次配对拟合、58 个合成输入的 73 组机制配对（146 次拟合），以及全部 64 个壳层几何诊断。六层环的全部 30 份正常输出与归档预测逐点编号一致；存档失败也照常保留。未重跑全量 1,614 输入、全部真实数据或第三方算法。
 
 ## 研究边界
 
 IDP 用于所选度量下有可观测密度或空间结构的点集。坐标缩放会改变邻域和桥长；同一实体内的采样梯度也可能造成误切。硬分配输出不能直接用作背景噪声拒收。
 
-审核稿同时保留历史配对比较、新留出扫描和非圆形嵌套壳层结果。非圆形壳层试验中，各比较设置均未完整恢复最稀有层；不能将历史规则环的表现推广到任意嵌套流形。这些是审核稿记载的结果，本次归档未重新执行实验。
+审核稿同时保留历史配对比较、新留出扫描和非圆形嵌套壳层结果。非圆形壳层试验中，各比较设置均未完整恢复最稀有层；不能将历史规则环的表现推广到任意嵌套流形。完整成绩、失败类型和本次验证范围分别见[审稿资料](research/reviewer/README.md)、[最新对照材料](research/comparison/README.md)和[导入验证记录](docs/import-status.md)。
 
 ## 目录
 
 ```text
 .
 ├── README.md
-├── LICENSE
-├── assets/
-│   └── idp-banner.svg
-└── docs/
-    ├── algorithm.md
-    ├── import-status.md
-    ├── provenance.json
-    └── review/
-        └── IDP_0.3.0_technical_review.docx
+├── pyproject.toml      # 0.3.0 原始安装配置
+├── idp/                # 六个冻结核心模块
+├── examples/           # 最小调用示例
+├── tests/              # 合成样例逐点标签回归
+├── scripts/            # 来源及哈希核验
+├── docs/               # 算法、复现、来源及验证记录
+├── assets/             # 首页图形
+└── research/
+    ├── reviewer/       # 精选紧凑审稿补充资料
+    └── comparison/     # 最新对照复核的精选记录与脚本
 ```
 
 ## 许可证与资料
 
-保留建库时已有的 [MIT License](LICENSE)。第三方代码、数据和文献各自的许可须独立核对，不因本仓库的许可证而取得再分发授权。当前未纳入第三方实现或原始数据。
+保留建库时已有的 [MIT License](LICENSE)。第三方代码、数据和文献各自的许可须独立核对，不因本仓库的许可证而取得再分发授权。真实流式细胞坐标、原始扫描和大体积测量归档未纳入；对照包中的 Hou 方法移植与相关运行器因尚未核清再分发依据而未上传。[逐文件取舍](docs/source-import.json)记录原包哈希、来源路径和排除原因。

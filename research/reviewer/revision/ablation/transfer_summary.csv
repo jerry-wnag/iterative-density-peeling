@@ -1,0 +1,5 @@
+panel,policy,inputs,changed,exact_on,exact_off,refits_on,refit_inputs,rare_iou_on,rare_iou_off,gain_iou,loss_iou
+external,archive,12,0,2,2,0,0,0.7222222222222222,0.7222222222222222,0,0
+external,specialist,12,4,1,1,37,10,0.7655774631246118,0.7655774631246118,0,0
+shell,archive,64,0,0,0,0,0,0.0,0.0,0,0
+shell,specialist,64,1,0,0,55,41,0.09392172931235432,0.09321150203962704,1,0

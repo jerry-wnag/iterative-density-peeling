@@ -1,0 +1,6 @@
+# Optional score summaries and figure rendering. Core runtime is in pyproject.toml.
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib

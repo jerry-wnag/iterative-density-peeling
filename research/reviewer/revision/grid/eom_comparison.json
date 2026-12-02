@@ -1,0 +1,161 @@
+{
+  "strict_binary35_thin4": {
+    "axes": [
+      "strict_ok",
+      "binary_35",
+      "thin_4"
+    ],
+    "n": 0,
+    "settings": []
+  },
+  "strict_upper_binary35_thin4": {
+    "axes": [
+      "strict_optimistic",
+      "binary_35",
+      "thin_4"
+    ],
+    "n": 0,
+    "settings": []
+  },
+  "strict_upper_binary30_thin4": {
+    "axes": [
+      "strict_optimistic",
+      "flow_binary_historical",
+      "thin_4"
+    ],
+    "n": 0,
+    "settings": []
+  },
+  "binary35_thin4": {
+    "axes": [
+      "binary_35",
+      "thin_4"
+    ],
+    "n": 0,
+    "settings": []
+  },
+  "binary30_thin4": {
+    "axes": [
+      "flow_binary_historical",
+      "thin_4"
+    ],
+    "n": 0,
+    "settings": []
+  },
+  "lidar12_binary35_thin4": {
+    "axes": [
+      "sydney_heldout",
+      "binary_35",
+      "thin_4"
+    ],
+    "n": 0,
+    "settings": []
+  },
+  "real_9": {
+    "axes": [
+      "flow_binary_historical",
+      "flow_binary_new",
+      "flow_subtype_historical",
+      "flow_subtype_new",
+      "sydney_development",
+      "sydney_heldout",
+      "thin_16",
+      "thin_4",
+      "thin_8"
+    ],
+    "n": 0,
+    "settings": []
+  },
+  "pooled_4": {
+    "axes": [
+      "binary_35",
+      "subtype_17",
+      "sydney_original_15",
+      "thinned_30"
+    ],
+    "n": 0,
+    "settings": []
+  },
+  "marginal": {
+    "strict_ok": 0,
+    "strict_optimistic": 0,
+    "flow_binary_historical": 36,
+    "flow_binary_new": 38,
+    "flow_subtype_historical": 4,
+    "flow_subtype_new": 0,
+    "sydney_development": 48,
+    "sydney_heldout": 10,
+    "thin_16": 22,
+    "thin_4": 0,
+    "thin_8": 0,
+    "binary_35": 38,
+    "thinned_30": 0
+  },
+  "ranges": {
+    "strict_ok": [
+      0.0,
+      79.0
+    ],
+    "strict_optimistic": [
+      0.0,
+      79.0
+    ],
+    "flow_binary_historical": [
+      0.4250226599400503,
+      0.9992824266140582
+    ],
+    "flow_binary_new": [
+      0.6253385602280825,
+      0.9992753623188406
+    ],
+    "flow_subtype_historical": [
+      0.0,
+      0.1739105339105339
+    ],
+    "flow_subtype_new": [
+      0.0,
+      0.0510204081632653
+    ],
+    "sydney_development": [
+      0.9530516431924884,
+      1.0
+    ],
+    "sydney_heldout": [
+      0.5434782608695653,
+      0.8529202279202278
+    ],
+    "thin_16": [
+      0.0,
+      1.0
+    ],
+    "thin_4": [
+      0.0,
+      0.9
+    ],
+    "thin_8": [
+      0.0,
+      0.9875
+    ],
+    "binary_35": [
+      0.4536392171240549,
+      0.9990472253915564
+    ],
+    "thinned_30": [
+      0.0,
+      0.9354166666666667
+    ]
+  },
+  "conditional_tradeoff": {
+    "flow_matching_settings": 38,
+    "max_thin4_among_flow_matching": 0.0,
+    "positive_thin4_settings": 4,
+    "max_binary35_with_positive_thin4": 0.939111035279427,
+    "max_strict_with_positive_thin4": 6,
+    "positive_thin4_configs": [
+      "H_m4_s3_a0",
+      "H_m4_s3_a1",
+      "H_m4_s4_a0",
+      "H_m4_s4_a1"
+    ]
+  }
+}

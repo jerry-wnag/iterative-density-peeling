@@ -1,0 +1,40 @@
+{
+  "commit": "b69ab9cdefa598fc88509e3abaed01efd522bff5",
+  "source_digest_sha256": {
+    "banknotefed.pkl": "740f1fb442f685f761d838246d59c5940d2b4969c21032998b918d16bcc0cc90",
+    "prelabelv_dbscan_dpc_banknote.mat": "92786322217fa84ebe1cc1690fcad57314808c551501f73ea07cb8761f3aa2f3"
+  },
+  "feature_shape": [
+    1372,
+    4
+  ],
+  "class_sizes": [
+    762,
+    610
+  ],
+  "source_ari_table3": 0.11,
+  "source_nmi_table4": 0.46,
+  "source_acc_table5": 0.18,
+  "source_configuration_as_reported": [
+    11,
+    0.028,
+    4
+  ],
+  "uci_reference": {
+    "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/00267/data_banknote_authentication.txt",
+    "sha256": "d0539aaed2139ba7a587b3e34fb345ce503ff7d5d33dbf9912d8e195ce425cb9",
+    "ordered_rows_matching_all_features_exactly": 1371,
+    "max_absolute_difference": 2.8000000000010574e-09,
+    "changed_zero_based_rows": [
+      293
+    ],
+    "matched_references_after_label_offset": 1372
+  },
+  "unique_feature_rows": 1348,
+  "repeated_feature_groups": 11,
+  "repeated_groups_with_same_archived_prediction": 11,
+  "X_sha256_f64_le_row_major": "c5c448a17bda814a201d81b29987a2c39c30e2e6a7f20287cf4d1a1704c90488",
+  "y_sha256_i64_le": "6fcc7575a4ecbcf96014c9873d076fa96c78828fe4abb1b09b210677e07a9af5",
+  "published_output_reused": "DBSCAN-DPC Banknote only",
+  "idp_seed": 0
+}

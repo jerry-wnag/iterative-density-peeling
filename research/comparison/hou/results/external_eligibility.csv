@@ -1,0 +1,10 @@
+dataset,published_n,published_d,published_k,released_n,released_d,released_k,source_sha256,status
+seeds,210,7,3,210,7,3,58c023b7b4d59dfd8255fc1cd83f0a5f052720cb34756c5b9c5e931b8bc75925,eligible
+wine,178,13,3,178,13,3,c360070505cfc05b5fc94aa6ebfb515374b325a384a70799a49436ab146941c9,eligible
+heart,303,13,2,303,13,2,0700b2e3cb9aba61e32fb0f78e4bd4eac01e5ffd010de9d33afe4053c831401b,eligible
+banknote,1372,4,2,1372,4,2,740f1fb442f685f761d838246d59c5940d2b4969c21032998b918d16bcc0cc90,eligible
+landsat,6435,36,6,2000,36,6,87f20c78dfe5eb79f29ff47a99682a71a0e2b16b84adbd58b34fc47ba9a9a354,shape or class mismatch
+MSRA25,2000,128,25,1799,2,12,d5c3005b6a42806c8c797b72f0a45e9efc17829e926423de52276c800da2e796,shape or class mismatch
+Palmdata,2000,128,10,2000,2,100,2ce962216cf1c6d8281c4eb8b58509f8b0c36186217735f43883fef771ed6e19,shape or class mismatch
+USPS,11000,256,10,,,,,no released input
+PenDigits,10992,16,10,,,,,no released input

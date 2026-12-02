@@ -1,0 +1,21 @@
+{
+  "text_pattern_scan": "pass",
+  "detected_secret_patterns": [],
+  "nested_synthetic_archives": [
+    {
+      "path": "research/reviewer/revision/ablation/six_regular_fixtures.zip",
+      "numeric_synthetic_inputs": 15,
+      "crc": null
+    },
+    {
+      "path": "research/reviewer/revision/mechanism/selected_synthetic_fixtures.zip",
+      "numeric_synthetic_inputs": 58,
+      "crc": null
+    }
+  ],
+  "new_document_relative_links": "pass",
+  "curated_score_reproduction_matches_original": true,
+  "non_synthetic_per_point_npz": "excluded",
+  "publication_files": 200,
+  "publication_bytes": 17527249
+}

@@ -3,9 +3,8 @@
   "documented_algorithm_version": "0.3.0",
   "import_date": "2026-12-02",
   "timezone": "Asia/Shanghai",
-  "import_scope": "documentation_only",
-  "algorithm_source_acquired": false,
-  "algorithm_runs_in_this_import": 0,
+  "import_scope": "frozen_core_and_curated_reproducibility_materials",
+  "algorithm_source_acquired": true,
   "materials": [
     {
       "path": "docs/review/IDP_0.3.0_technical_review.docx",
@@ -27,10 +26,19 @@
     "sha256": "bc220b6cec4e77c89ea9ef1aa560e0b82e1298f9f4078fa27cc938de4b4772f6",
     "relation_to_selected_review": "earlier_distinct_text_not_copies_of_selected_review"
   },
-  "missing_materials": [
-    "0.3.0 frozen source package",
-    "peer review supplement package",
-    "latest paired verification package"
+  "license": "Existing repository MIT LICENSE retained without modification; third-party rights require separate review.",
+  "original_archives": [
+    {
+      "archive": "IDP_0.3.0_Reviewer_Supplement.zip",
+      "sha256": "a05f6f0e6d88319db8c3ecf26ebb38fecb96907a3e265a22aaa06b01353b1b60",
+      "bytes": 3415064
+    },
+    {
+      "archive": "IDP_0.3.0_对照数据与复核代码.zip",
+      "sha256": "124ba7bddf7a6e7346ca156e395f95d826eb1a183cf84cc213f60d9519963933",
+      "bytes": 40744738
+    }
   ],
-  "license": "Existing repository MIT LICENSE retained without modification; third-party rights require separate review."
+  "file_level_source_map": "source-import.json",
+  "verification_record": "../validation/2026-12-02/verification.json"
 }

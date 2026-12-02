@@ -1,0 +1,14 @@
+{
+  "selected_pairs": 73,
+  "source_inputs": 58,
+  "fits": 146,
+  "specialist_losses": 44,
+  "specialist_pure_oversplits": 44,
+  "first_fracture_stage": {
+    "density": 43,
+    "spatial": 1
+  },
+  "first_fractured_residuals_single_truth": 38,
+  "fixtures_sha256": "9b8c4923f5983b87e903cdbe30d768b44a66c49a9e5fe3f5be8bfa46a29071a0",
+  "paired_csv_sha256": "f9c7a55f0a1e6d0438e8c636d9072ccc4c40c72f8049a0e86f47247f9b429f0e"
+}

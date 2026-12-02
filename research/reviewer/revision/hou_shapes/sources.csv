@@ -1,0 +1,17 @@
+case,expected_n,expected_k,DBSCAN_DPC_published_ari,source_url,sha256,status
+2d4c2,863,4,0.9918,,,no unambiguous filename
+Ls,1725,6,1,,,no unambiguous filename
+Donut2,1000,2,0.984,https://raw.githubusercontent.com/milaan9/Clustering-Datasets/96df4c32d3d58746c13acf8997449aa1ae54c0e1/02.%20Synthetic/donut2.arff,81b42695fe14828ee25be0bfd79c64445cb2f54e15038d610152c4518b720a55,available
+Complex9,3031,9,1,https://raw.githubusercontent.com/milaan9/Clustering-Datasets/96df4c32d3d58746c13acf8997449aa1ae54c0e1/02.%20Synthetic/complex9.arff,5f4ac9bd4be5cebbd94baf51488a1d7ffef40acfee31982f3dc33e70b8fafcee,available
+DB,629,4,1,,,no unambiguous filename
+R15,600,15,0.9928,https://raw.githubusercontent.com/milaan9/Clustering-Datasets/96df4c32d3d58746c13acf8997449aa1ae54c0e1/02.%20Synthetic/R15.arff,e37e59a473b7671af79fe11d31ce07f76d11963f9efc1dff00d206285fe63ccf,available
+D13,588,13,0.949,,,no unambiguous filename
+S1,5000,15,0.9884,https://raw.githubusercontent.com/milaan9/Clustering-Datasets/96df4c32d3d58746c13acf8997449aa1ae54c0e1/02.%20Synthetic/s-set1.arff,d107e62555f1a7da8a5e700e18bd315252f39253bc5e0bfd71aa6ce8bc79e2d3,available
+Xclara,3000,3,0.9939,https://raw.githubusercontent.com/milaan9/Clustering-Datasets/96df4c32d3d58746c13acf8997449aa1ae54c0e1/02.%20Synthetic/xclara.arff,fe968dc2b7f261b8f57b508b27b7105c141c8832a1f5a920883e89ac50982d62,available
+DS850,850,5,0.974,https://raw.githubusercontent.com/milaan9/Clustering-Datasets/96df4c32d3d58746c13acf8997449aa1ae54c0e1/02.%20Synthetic/DS-850.arff,f1154aaec7b8ca4418eb4c0dc49ff719605b3e93f512cf1dc45edcc92b45e3f3,available
+D3cno123,715,3,0.9805,https://raw.githubusercontent.com/milaan9/Clustering-Datasets/96df4c32d3d58746c13acf8997449aa1ae54c0e1/02.%20Synthetic/2d-3c-no123.arff,b964e1e014e6533aff24b6d897cc36f44d4fb271bad57778b104de91bfb37b83,available
+Compound,399,6,0.8553,https://raw.githubusercontent.com/milaan9/Clustering-Datasets/96df4c32d3d58746c13acf8997449aa1ae54c0e1/02.%20Synthetic/compound.arff,4c844f1be9d0d937455668f5ef2906e9f1eb8fb4647e3af7fd58ec7af3d820f9,available
+Pathbased,300,3,0.7752,https://raw.githubusercontent.com/milaan9/Clustering-Datasets/96df4c32d3d58746c13acf8997449aa1ae54c0e1/02.%20Synthetic/pathbased.arff,11dde937254998ed0e83bdb17f914705574f238814122c1430bd2fca6a1e576b,available
+Complex8,2551,8,0.9412,https://raw.githubusercontent.com/milaan9/Clustering-Datasets/96df4c32d3d58746c13acf8997449aa1ae54c0e1/02.%20Synthetic/complex8.arff,81acca052d5f4106de0d1171ff891ad1baf093c772b0751582d0cb4f51ea3f9b,available
+Jain,373,2,1,https://raw.githubusercontent.com/milaan9/Clustering-Datasets/96df4c32d3d58746c13acf8997449aa1ae54c0e1/02.%20Synthetic/jain.arff,c0abbd843bc924539af91e39c7008e518fd77b6d874a69918401e083b58ebfda,available
+Disk6000n,6000,2,0.9694,https://raw.githubusercontent.com/milaan9/Clustering-Datasets/96df4c32d3d58746c13acf8997449aa1ae54c0e1/02.%20Synthetic/disk-6000n.arff,26dd6288ce3af90ae3b1eb028f7e8ffb445369c0f25784b1f02a1064f9309293,available
