@@ -8,6 +8,8 @@
 
 **Iterative Density Peeling**
 
+**Keywords:** iterative density peeling · density contrast · rare-cluster recovery · density imbalance · point-cloud clustering · minimum spanning trees · nearest neighbors · reproducible research.
+
 Screening for rare geometric structures in point clouds with imbalanced sampling densities. IDP first seeks reproducible density layers, then checks spatial gaps. When a strict-majority backbone satisfies the geometric certificate, it is peeled away and neighborhoods and partitions are recomputed on the residual points.
 
 [Quick start](#quick-start) · [Algorithm overview](docs/algorithm.en.md) · [Reproduction guide](docs/reproducing.en.md) · [Technical review (Chinese original)](docs/review/IDP_0.3.0_technical_review.docx) · [Provenance and verification](docs/import-status.en.md) · [New experiments](research/extensions/2026-12-03/README.en.md)

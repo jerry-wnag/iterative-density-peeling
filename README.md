@@ -8,6 +8,8 @@
 
 **Iterative Density Peeling · 迭代密度剥离**
 
+**关键词：** 迭代密度剥离 · 密度对比 · 稀疏簇恢复 · 密度不均衡 · 点云聚类 · 最小生成树 · 近邻分析 · 可复现研究。
+
 面向密度不平衡点云中的稀有几何结构筛查：先寻找可重复的密度分层，再检验空间间隙；当严格多数主干满足几何证书时，将其剥离，在余集上重新估计邻域和分区。
 
 [快速开始](#快速开始) · [算法概览](docs/algorithm.md) · [复现指南](docs/reproducing.md) · [技术审核稿](docs/review/IDP_0.3.0_technical_review.docx) · [来源与验证](docs/import-status.md) · [新增实验](research/extensions/2026-12-03/README.md)
