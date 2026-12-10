@@ -1,0 +1,18 @@
+{
+  "cases": [
+    {
+      "case": "historical_fresh__quad_iid_01",
+      "CTCEHC_fits": 2,
+      "DVIOC_study_fits": 73,
+      "all_label_hashes_match": true
+    },
+    {
+      "case": "historical_fresh__ring_small_00",
+      "CTCEHC_fits": 2,
+      "DVIOC_study_fits": 73,
+      "all_label_hashes_match": true
+    }
+  ],
+  "frozen_core": "idp/__init__.py",
+  "prediction_count": 150
+}

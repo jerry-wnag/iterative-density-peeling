@@ -68,3 +68,13 @@ python research/reviewer/figures/plot_manuscript.py --output-dir outputs/plots
 审稿目录有一份与根目录相同的冻结 `code/idp/` 快照，作为原始版本的参考快照；上述拟合命令通过 `--source .` 明确选择根目录的生产源码。其他重复来源及取舍见 [source-import.json](source-import.json)。
 
 图 2 及非合成逐点标签的再评分还需要原包中的 Sydney 索引或相应预测 NPZ；这些文件经本次取舍未加入仓库。原始说明与原始清单均另存 SOURCE_ 文件，避免把当前精选清单误认为完整原包清单。
+
+## 新增对照实验
+
+```bash
+python research/extensions/2026-12-03/verify.py
+python research/extensions/2026-12-03/verify.py --predictions
+python research/extensions/2026-12-03/replay_synthetic.py --case historical_fresh__ring_small_00 --out replay-extension
+```
+
+可在仓库内核验 529 个生成输入与 13,249 份预测；选择案例可重跑 CTCEHC、DVIOC 重建及两种 IDP 策略。依赖、原始脚本与适配入口、测量输入和外部基准的排除范围见[增量说明](../research/extensions/2026-12-03/README.md)。

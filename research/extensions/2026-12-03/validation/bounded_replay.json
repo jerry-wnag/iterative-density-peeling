@@ -1,0 +1,130 @@
+{
+  "ctcehc": [
+    {
+      "case": "historical_fresh__quad_iid_01",
+      "mode": "known_K",
+      "archived_label_hash_matches": true,
+      "preliminary_reference_matches": true,
+      "direct_reference_matches": true
+    },
+    {
+      "case": "historical_fresh__quad_iid_01",
+      "mode": "fixed_K1",
+      "archived_label_hash_matches": true
+    },
+    {
+      "case": "historical_fresh__quad_regular_00",
+      "mode": "known_K",
+      "archived_label_hash_matches": true,
+      "preliminary_reference_matches": true,
+      "direct_reference_matches": true
+    },
+    {
+      "case": "historical_fresh__quad_regular_00",
+      "mode": "fixed_K1",
+      "archived_label_hash_matches": true
+    },
+    {
+      "case": "sheared_curve_2d_g0_c0_r0",
+      "mode": "known_K",
+      "archived_label_hash_matches": true,
+      "preliminary_reference_matches": true,
+      "direct_reference_matches": true
+    },
+    {
+      "case": "sheared_curve_2d_g0_c0_r0",
+      "mode": "fixed_K1",
+      "archived_label_hash_matches": true
+    },
+    {
+      "case": "historical_fresh__ring_small_00",
+      "mode": "known_K",
+      "archived_label_hash_matches": true,
+      "preliminary_reference_matches": true,
+      "direct_reference_matches": true
+    },
+    {
+      "case": "historical_fresh__ring_small_00",
+      "mode": "fixed_K1",
+      "archived_label_hash_matches": true
+    }
+  ],
+  "calibration_G": [
+    {
+      "case": "jain",
+      "archived_labels_match": true
+    },
+    {
+      "case": "flame",
+      "archived_labels_match": true
+    },
+    {
+      "case": "3-spiral",
+      "archived_labels_match": true
+    },
+    {
+      "case": "wine",
+      "archived_labels_match": true
+    }
+  ],
+  "single_replays": [
+    {
+      "case": "historical_fresh__core_gauss44_04",
+      "fits": 73,
+      "label_hash_mismatches": [],
+      "maximum_metric_error": 5.551115123125783e-17
+    },
+    {
+      "case": "historical_history__fresh_student_ind_01",
+      "fits": 73,
+      "label_hash_mismatches": [],
+      "maximum_metric_error": 0.0
+    },
+    {
+      "case": "historical_fresh__core_single28_00",
+      "fits": 73,
+      "label_hash_mismatches": [],
+      "maximum_metric_error": 5.551115123125783e-17
+    },
+    {
+      "case": "historical_fresh__ring_iid_single_03",
+      "fits": 73,
+      "label_hash_mismatches": [],
+      "maximum_metric_error": 0.0
+    },
+    {
+      "case": "historical_fresh__ring_thick_01",
+      "fits": 73,
+      "label_hash_mismatches": [],
+      "maximum_metric_error": 0.0
+    },
+    {
+      "case": "historical_holdout__ring_uneven_single_00",
+      "fits": 73,
+      "label_hash_mismatches": [],
+      "maximum_metric_error": 0.0
+    },
+    {
+      "case": "historical_fresh__core_single44thick_04",
+      "fits": 73,
+      "label_hash_mismatches": [],
+      "maximum_metric_error": 5.551115123125783e-17
+    },
+    {
+      "case": "historical_history__fresh_gauss10_04",
+      "fits": 73,
+      "label_hash_mismatches": [],
+      "maximum_metric_error": 0.0
+    }
+  ],
+  "scope": {
+    "ctcehc_port_fits": 8,
+    "direct_reference_fits": 4,
+    "DVIOC_R_G_calibration_fits": 4,
+    "single_case_full_configuration_fits": 584,
+    "single_cases": 8,
+    "full_40079_fit_cohort_rerun": false
+  },
+  "all_passed": true,
+  "loaded_core": "Frozen 0.3.0 core; six hashes match repository idp/"
+}

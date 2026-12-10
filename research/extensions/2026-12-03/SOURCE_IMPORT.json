@@ -1,0 +1,472 @@
+{
+  "date": "2026-12-10",
+  "core_version": "0.3.0",
+  "archives": [
+    {
+      "key": "ctcehc",
+      "sha256": "9b14fe7a2bd3f4fda7a52d22283c42c768215f5addc30f043ebcf753e6f9111b",
+      "bytes": 282605,
+      "files": 14,
+      "filename": "IDP_CTCEHC_Hou_comparison_20261203.zip"
+    },
+    {
+      "key": "dvioc",
+      "sha256": "5fdc211c750a9001649813285c85bd12d6d5ce82bc7f418c93069f918c931bb7",
+      "bytes": 5168584,
+      "files": 40,
+      "filename": "IDP_DVIOC_reconstruction_comparison_20261203.zip"
+    }
+  ],
+  "source_members": [
+    {
+      "archive": "ctcehc",
+      "member": "ctcehc/README.md",
+      "bytes": 3482,
+      "sha256": "5758d6d2d95cf9661866bf0a8b3f45aa591af21cad920c2f042114a02f16bf77",
+      "included": true,
+      "path": "ctcehc/SOURCE_README_zh.md"
+    },
+    {
+      "archive": "ctcehc",
+      "member": "ctcehc/LICENSE.upstream",
+      "bytes": 1503,
+      "sha256": "39e1a1be6e702f75ab28d654bce64e5ae43ad7512ddb504e5327e5af1822b3d8",
+      "included": true,
+      "path": "ctcehc/LICENSE.upstream"
+    },
+    {
+      "archive": "ctcehc",
+      "member": "ctcehc/compare.py",
+      "bytes": 7398,
+      "sha256": "0eb98b7ab402f283d2902d474909646aff76747e2a666e331fafb35afe009b1d",
+      "included": true,
+      "path": "ctcehc/compare.py"
+    },
+    {
+      "archive": "ctcehc",
+      "member": "ctcehc/verify.py",
+      "bytes": 3273,
+      "sha256": "aa8b1adf61d9104e8da10fea8d1c9b432c8906efee086191b9b7bc473e23385b",
+      "included": true,
+      "path": "ctcehc/verify.py"
+    },
+    {
+      "archive": "ctcehc",
+      "member": "ctcehc/score_audit.py",
+      "bytes": 3274,
+      "sha256": "3edcdb004d9f3c6183279ea40d3d21159b1478a7f908bdeb5d73e75c0a70aa2c",
+      "included": true,
+      "path": "ctcehc/score_audit.py"
+    },
+    {
+      "archive": "ctcehc",
+      "member": "ctcehc/audit2.log",
+      "bytes": 618,
+      "sha256": "49705335fc4d7a3ed240e0d0cc0d71117e72576d2917bf6a6ed872ae404abf7a",
+      "included": false,
+      "reason": "Redundant execution log; structured reference and score audits retained."
+    },
+    {
+      "archive": "ctcehc",
+      "member": "ctcehc/run2.log",
+      "bytes": 134,
+      "sha256": "0da125553a107b37dec4d034fb60cc8bd2fdd50cce239e0558b55f72a9f605e0",
+      "included": false,
+      "reason": "Redundant execution log; structured results retained."
+    },
+    {
+      "archive": "ctcehc",
+      "member": "ctcehc/results/independent_rescores.csv",
+      "bytes": 151333,
+      "sha256": "c1e63ac920ab6845b8a96d7217cd0c526143e948fa97b71b258014c5f8c41a20",
+      "included": true,
+      "path": "ctcehc/results/independent_rescores.csv"
+    },
+    {
+      "archive": "ctcehc",
+      "member": "ctcehc/results/predictions.npz",
+      "bytes": 513827,
+      "sha256": "394288c18d2ef97f310f005c75135e43ac70edc7ea7e60b26d93a0931656bdfd",
+      "included": false,
+      "reason": "Mixed synthetic and measured-input per-point predictions; whole archive withheld. A separately identified synthetic-only subset is supplied."
+    },
+    {
+      "archive": "ctcehc",
+      "member": "ctcehc/results/reference_audit.json",
+      "bytes": 760,
+      "sha256": "34b7083cb62bc4b279056dd513132439664ff83d5149787c1996359c43e1b6c5",
+      "included": true,
+      "path": "ctcehc/results/reference_audit.json"
+    },
+    {
+      "archive": "ctcehc",
+      "member": "ctcehc/results/score_audit.json",
+      "bytes": 76,
+      "sha256": "3abd35d3ea61da2073511a98674a04925aa86026379e0bc8f4a2c46cb53672d4",
+      "included": true,
+      "path": "ctcehc/results/score_audit.json"
+    },
+    {
+      "archive": "ctcehc",
+      "member": "ctcehc/results/scores.csv",
+      "bytes": 296040,
+      "sha256": "75e9cebe395687e9e483edb6d7e468a3b6855e559cd400acc4a38ce8e46db5cb",
+      "included": true,
+      "path": "ctcehc/results/scores.csv"
+    },
+    {
+      "archive": "ctcehc",
+      "member": "ctcehc/results/summary.csv",
+      "bytes": 2096,
+      "sha256": "027f867c8871cbefec36b8bfc9bc1c20952d385e67f16d8574fa2f7ff817daec",
+      "included": true,
+      "path": "ctcehc/results/summary.csv"
+    },
+    {
+      "archive": "ctcehc",
+      "member": "ctcehc/SHA256SUMS.txt",
+      "bytes": 1182,
+      "sha256": "08c533b71ff58c28fb9d1f35b06690399f5df337a6b05df7330f562019f5f610",
+      "included": true,
+      "path": "ctcehc/SOURCE_SHA256SUMS.txt"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/README_zh.md",
+      "bytes": 4700,
+      "sha256": "0411a1553af5dd37bff260c1ef2cca8b8ccfc12043c3a11faa495a56136266cb",
+      "included": true,
+      "path": "dvioc/SOURCE_README_zh.md"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/SHA256SUMS.txt",
+      "bytes": 3486,
+      "sha256": "67087c03cb4b7c55b539228df7b215ec6b438415f181ac3a6e9eeae98d07b340",
+      "included": true,
+      "path": "dvioc/SOURCE_SHA256SUMS.txt"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/audit_summary.py",
+      "bytes": 6074,
+      "sha256": "b490fa82e5bf80b243b69542990ccc99a2d1311406f63a83e7c0348aea5b8675",
+      "included": true,
+      "path": "dvioc/audit_summary.py"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/bench/3-spiral.npz",
+      "bytes": 7978,
+      "sha256": "02527633be4e4a5027f63c9d97d78294afa9b7f9fb7f593066495a8485084d2b",
+      "included": false,
+      "reason": "Third-party benchmark coordinates; redistribution basis not established in this import."
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/bench/flame.npz",
+      "bytes": 6250,
+      "sha256": "4997a8d66eea124f1fa79c5d4c090b08e821e2af1115be3f2f31de262206b99c",
+      "included": false,
+      "reason": "Third-party benchmark coordinates; redistribution basis not established in this import."
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/bench/jain.npz",
+      "bytes": 9442,
+      "sha256": "66b37df5f9fe522e9a4641c8a59f81476e349f7878574bd1ab04c62648ee56b5",
+      "included": false,
+      "reason": "Third-party benchmark coordinates; redistribution basis not established in this import."
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/bench/wine.npz",
+      "bytes": 20426,
+      "sha256": "8a390e7e375d73604379e4638ac6b79913e1bbb8fc8d4161b4779296d504a83d",
+      "included": false,
+      "reason": "Third-party benchmark coordinates; obtain from the cited source under its terms."
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/bench_idp.csv",
+      "bytes": 499,
+      "sha256": "ead4ccd01d7373940fddaa2afdd5bb85468fdb5d0c698d805e79cb60ad92816b",
+      "included": true,
+      "path": "dvioc/bench_idp.csv"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/bench_inputs.py",
+      "bytes": 4420,
+      "sha256": "9305968bb2afadc2f78d919f3cb0bf912cf3046b8a89a01eac8d2c765e77dc49",
+      "included": false,
+      "reason": "Embeds compressed third-party benchmark coordinates; withheld with those coordinates."
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/bench_predictions.npz",
+      "bytes": 142500,
+      "sha256": "c38e946b10e2a12531998eb995dc9a4b5d0c44987a2bc4c56c1aeb2aa8e8d253",
+      "included": false,
+      "reason": "Per-point predictions on external benchmark coordinates; scalar calibration records retained."
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/bench_validation.csv",
+      "bytes": 48943,
+      "sha256": "459c12e2d22ecd144c5d810e1b0cec31878250f6103da3a9ca9457bbe5841b1e",
+      "included": true,
+      "path": "dvioc/bench_validation.csv"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/bench_variants_summary.csv",
+      "bytes": 7957,
+      "sha256": "fd3b5e45ec8cd3051f051e07e09a36f06be8b514bab0403aa92d24970007f59a",
+      "included": true,
+      "path": "dvioc/bench_variants_summary.csv"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/dvioc.py",
+      "bytes": 6191,
+      "sha256": "b0d90092fac122febec8b90ee94f7172ba01f451c17525b35d0e9a93e2e99aac",
+      "included": true,
+      "path": "dvioc/dvioc.py"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/environment.txt",
+      "bytes": 120,
+      "sha256": "926c1014ddceb19ec85f9992243210935b2fbdcc3a52690ee00ae8038274af58",
+      "included": true,
+      "path": "dvioc/environment.txt"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/focused.json",
+      "bytes": 522,
+      "sha256": "7cfb950a9d9d9e84761e07d33452a2ef86ed0dca21dbdd4322667275d2ec5786",
+      "included": true,
+      "path": "dvioc/focused.json"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/missing.txt",
+      "bytes": 140,
+      "sha256": "b7f628115b6dc8ac540be0d374c9308139adbbc90c17ac9726042e36d46f9119",
+      "included": true,
+      "path": "dvioc/missing.txt"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/protocol.md",
+      "bytes": 3770,
+      "sha256": "adcb2c1f912af348099313704948fcd4c83964391ccc19fd33560fa37e8d0576",
+      "included": true,
+      "path": "dvioc/protocol.md"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/results/audit.json",
+      "bytes": 873,
+      "sha256": "1b0f2a9cdbbf66c1fe78c62040364eea97c5c9b8170fafa0c90bc6cba2fdb898",
+      "included": true,
+      "path": "dvioc/results/audit.json"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/results/best_panel_rare_diagnostic.csv",
+      "bytes": 1290,
+      "sha256": "54cc06c4414e62816a79ed04a962892d8026019899f6fefcd3e75a19d2f62c5e",
+      "included": true,
+      "path": "dvioc/results/best_panel_rare_diagnostic.csv"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/results/flow_ext/predictions.npz",
+      "bytes": 323468,
+      "sha256": "7ad41ffea5f8dd444866dadee293bfa0531464b5d80eb256acee586309adeecb",
+      "included": false,
+      "reason": "Measured cytometry per-point predictions; excluded under the existing publication boundary."
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/results/flow_ext/scores.csv",
+      "bytes": 188275,
+      "sha256": "532760ec4cf567ceb191a7c7fa56d717dcff75cb872fc2ceb5ca44901196a180",
+      "included": true,
+      "path": "dvioc/results/flow_ext/scores.csv"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/results/flow_hist/predictions.npz",
+      "bytes": 311488,
+      "sha256": "65a943ef0e2423957743cdf3423cd9a890e0c8ea948668ee1c1ea5a5f968ed92",
+      "included": false,
+      "reason": "Measured cytometry per-point predictions; excluded under the existing publication boundary."
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/results/flow_hist/scores.csv",
+      "bytes": 158800,
+      "sha256": "a445f1d84d22b143eeec0a4bd476abf8f9b5fe0be1f4e971143bb39220867963",
+      "included": true,
+      "path": "dvioc/results/flow_hist/scores.csv"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/results/historical_front.csv",
+      "bytes": 9700,
+      "sha256": "aacf4ec8fc72476729b5c2709efa144db583777817c73f361c4b3c24531d589d",
+      "included": true,
+      "path": "dvioc/results/historical_front.csv"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/results/idp_specialist_pairwise.csv",
+      "bytes": 12842,
+      "sha256": "170fff8d431b4db54dd5ce792174c97f5dc18289aa471dad1e99a4e578740f12",
+      "included": true,
+      "path": "dvioc/results/idp_specialist_pairwise.csv"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/results/lidar/predictions.npz",
+      "bytes": 165081,
+      "sha256": "71abf75436dab130ecb87188b139ae80a4064812f64230f2c9eed16129741fce",
+      "included": false,
+      "reason": "Measured scan per-point predictions; excluded under the existing publication boundary."
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/results/lidar/scores.csv",
+      "bytes": 103395,
+      "sha256": "a671335049eb4878ed118ce67bb9624d38a1678b5a3518907cdf789d93d84208",
+      "included": true,
+      "path": "dvioc/results/lidar/scores.csv"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/results/oracle_diagnostic.csv",
+      "bytes": 603,
+      "sha256": "9fce9b323607c6972af3335d3ebec5b4c5c366ea565d1e7254de7e7d12a1a877",
+      "included": true,
+      "path": "dvioc/results/oracle_diagnostic.csv"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/results/rings_shell/predictions.npz",
+      "bytes": 6690404,
+      "sha256": "1ec34d8f07719bf392e53b7b394556a69e5a0a5cd4564d4022bc31bf0054a9db",
+      "included": true,
+      "path": "dvioc/results/rings_shell/predictions.npz"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/results/rings_shell/scores.csv",
+      "bytes": 3660002,
+      "sha256": "d1224f962762547111b722f4cdcbd5bb6c9cf020b0a37337c42c966f716e3620",
+      "included": true,
+      "path": "dvioc/results/rings_shell/scores.csv"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/results/single/scores.csv",
+      "bytes": 8118528,
+      "sha256": "75d927c15639203cdc20db17716fe36c7981e1241f17139ef9b6173887b4ac46",
+      "included": false,
+      "reason": "Incomplete pre-timeout table superseded by single_complete_scores.csv; retained in the original local archive."
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/results/single_complete_scores.csv",
+      "bytes": 8345915,
+      "sha256": "6e45dfc6fdc9151238df524cac2541260a9583ecba004129e7512f6a60d82938",
+      "included": true,
+      "path": "dvioc/results/single_complete_scores.csv"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/results/single_missing/predictions.npz",
+      "bytes": 279799,
+      "sha256": "375df8574ef2f787dbc906f4438dd7a8f54ac6eeab124999dfebc63297070766",
+      "included": true,
+      "path": "dvioc/results/single_missing/predictions.npz"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/results/single_missing/scores.csv",
+      "bytes": 110652,
+      "sha256": "6a79848b9926f90e5247e336f9005201ad2952ea0695c29eec54b8afaa03db3f",
+      "included": false,
+      "reason": "Rows are already present in single_complete_scores.csv; corresponding synthetic labels retained."
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/results/single_replay_cases.txt",
+      "bytes": 298,
+      "sha256": "0242506d184e709c0f4f1ecf64bbbd4cfb34a6f83e2e2c29c1644da1db00d83a",
+      "included": true,
+      "path": "dvioc/results/single_replay_cases.txt"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/results/single_replay_predictions.npz",
+      "bytes": 277269,
+      "sha256": "773d4a0740e210815a4f67ea001b0ebdeb826284a56e47de72169d62b97fa0b5",
+      "included": true,
+      "path": "dvioc/results/single_replay_predictions.npz"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/results/summary.csv",
+      "bytes": 40015,
+      "sha256": "220dc95f18c5e2e6e83860eae6e5f374cc4c0b3aec91727142a077bbcd28fe7d",
+      "included": true,
+      "path": "dvioc/results/summary.csv"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/run.py",
+      "bytes": 6360,
+      "sha256": "60a8f39c1f36491f36b432e98df6920d87c93371505c03fc7fabb00977a012a8",
+      "included": true,
+      "path": "dvioc/run.py"
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/validate.log",
+      "bytes": 2923,
+      "sha256": "29576ba8f706e956201e9edfaa526b906b5322e3351f648df59fcd18053920ad",
+      "included": false,
+      "reason": "Redundant execution log; calibration CSV records retained."
+    },
+    {
+      "archive": "dvioc",
+      "member": "experiment/validate.py",
+      "bytes": 1978,
+      "sha256": "ec022d545276f39726de58f20d117199f5cec1ce387d627adced543090830703",
+      "included": true,
+      "path": "dvioc/validate.py"
+    }
+  ],
+  "derived_data": [
+    {
+      "path": "data/synthetic_inputs.zip",
+      "description": "529 generated input files, preserving original NPZ member bytes and input hashes; all measured input files excluded."
+    },
+    {
+      "path": "data/synthetic_index.csv",
+      "description": "Case, group and original input-byte fingerprints for the generated subset."
+    },
+    {
+      "path": "ctcehc/results/synthetic_predictions.npz",
+      "description": "1058 CTCEHC predictions for the 529 generated inputs; 172 measured-input predictions excluded from the original mixed archive."
+    }
+  ],
+  "provided_synthetic_inputs": 529,
+  "provided_ctcehc_predictions": 1058,
+  "provided_dvioc_predictions": 12191,
+  "scope": "All canonical per-case score rows and aggregate results retained; measured coordinates and per-point predictions withheld. Raw source ZIPs remain unchanged locally."
+}

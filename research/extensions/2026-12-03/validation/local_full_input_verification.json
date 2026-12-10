@@ -1,0 +1,86 @@
+{
+  "input_cases": 615,
+  "group_counts": {
+    "iid": 45,
+    "regular": 45,
+    "shell": 64,
+    "lidar12": 12,
+    "lidar8": 8,
+    "single": 375,
+    "cd4cd8": 30,
+    "external_binary": 18,
+    "external_four_subtypes": 18
+  },
+  "formal_score_rows": 40079,
+  "formal_method_counts": {
+    "DVIOC_reconstruction": 38849,
+    "IDP": 1230
+  },
+  "predictions_checked": {
+    "CTCEHC_saved": 1230,
+    "Hou_saved": 615,
+    "DVIOC_study_saved": 13069,
+    "DVIOC_study_archived_replay": 584,
+    "calibration_saved": 496
+  },
+  "missing_full_prediction_cases": 370,
+  "saved_prediction_cases": 245,
+  "maximum_metric_error": 3.552713678800501e-15,
+  "summary_rows_checked": {
+    "ctcehc": 30,
+    "dvioc": 338
+  },
+  "calibration_G": {
+    "jain": {
+      "published": 1.0,
+      "reconstructed": 0.910742721700455
+    },
+    "flame": {
+      "published": 1.0,
+      "reconstructed": 0.4815346854361839
+    },
+    "3-spiral": {
+      "published": 1.0,
+      "reconstructed": 1.0
+    },
+    "wine": {
+      "published": 0.8951,
+      "reconstructed": 0.4286116299537603
+    }
+  },
+  "minmax_frontier": [
+    {
+      "method": "DVIOC_reconstruction",
+      "config": "N_g2_l0_k10",
+      "rare_iou": 0.0,
+      "fidelity": 1.0
+    },
+    {
+      "method": "IDP",
+      "config": "archive",
+      "rare_iou": 0.4666666666666667,
+      "fidelity": 0.9786666666666667
+    },
+    {
+      "method": "IDP",
+      "config": "specialist",
+      "rare_iou": 0.7987891737891737,
+      "fidelity": 0.5706666666666667
+    }
+  ],
+  "IDP_core_sha256": {
+    "__init__.py": "30251156cd4f10c231580422bc0230639cba23f0be2497fad5ef9f655567a330",
+    "common.py": "474043d6d2f80d38dc9704d8c200716236445555ca32fbc49e96b9d85528a232",
+    "density.py": "cf243bf2ae93f896be87fa10e93d418252b850bd97bcd0905ff8e5d6b36541d0",
+    "majority.py": "8d1fb7d21e46cb4068668ca8e320d8d1934d52363d93225135fe73948455e584",
+    "model.py": "8972e158744ea8cce22f336da6282a96e8f7823e345b60f068417f33dbf27237",
+    "spatial.py": "5a7bcdd90eafbcba02830af2b2ed54577fceb3ae7e1032a09184d6931ae467b2"
+  },
+  "fresh_fits_in_this_script": 0,
+  "runtime": {
+    "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "pandas": "2.2.3"
+  }
+}

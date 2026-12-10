@@ -68,3 +68,13 @@ These commands render historical Figures 1 and 3. Measured coordinates for Figur
 The reviewer directory retains a frozen `code/idp/` copy identical to the root implementation as an original-version reference snapshot. The fitting commands above explicitly select the root production source with `--source .`. See [source-import.json](source-import.json) for other duplicate sources and selection decisions.
 
 Figure 2 and rescoring of non-synthetic per-point labels also require the Sydney index or prediction NPZ files from the original package; those files are omitted. Original instructions and the complete original manifest are retained under `SOURCE_` filenames, so the current curated manifest can be distinguished from the full package manifest.
+
+## Additional comparison experiments
+
+```bash
+python research/extensions/2026-12-03/verify.py
+python research/extensions/2026-12-03/verify.py --predictions
+python research/extensions/2026-12-03/replay_synthetic.py --case historical_fresh__ring_small_00 --out replay-extension
+```
+
+The repository can verify 529 generated inputs and 13,249 predictions, and replay selected inputs with CTCEHC, reconstructed DVIOC and both IDP policies. See the [increment overview](../research/extensions/2026-12-03/README.en.md) for dependencies, archived scripts versus adapters, and withheld measurement/benchmark inputs.

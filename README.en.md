@@ -10,7 +10,7 @@
 
 Screening for rare geometric structures in point clouds with imbalanced sampling densities. IDP first seeks reproducible density layers, then checks spatial gaps. When a strict-majority backbone satisfies the geometric certificate, it is peeled away and neighborhoods and partitions are recomputed on the residual points.
 
-[Quick start](#quick-start) · [Algorithm overview](docs/algorithm.en.md) · [Reproduction guide](docs/reproducing.en.md) · [Technical review (Chinese original)](docs/review/IDP_0.3.0_technical_review.docx) · [Provenance and verification](docs/import-status.en.md)
+[Quick start](#quick-start) · [Algorithm overview](docs/algorithm.en.md) · [Reproduction guide](docs/reproducing.en.md) · [Technical review (Chinese original)](docs/review/IDP_0.3.0_technical_review.docx) · [Provenance and verification](docs/import-status.en.md) · [New experiments](research/extensions/2026-12-03/README.en.md)
 
 **Frozen implementation 0.3.0 · Python ≥ 3.10 · NumPy + SciPy**  
 Both operating points are retained. The core modules are byte-identical across three copies in the reviewer supplement and the latest comparison package.
@@ -66,7 +66,7 @@ python research/reviewer/check_shell_geometry.py
 
 Reaggregating the reviewer scores requires only the Python standard library. Geometry checks and clustering require NumPy and SciPy. Full commands for the paired six-layer-ring ablation and residual-mechanism trace are in the [reproduction guide](docs/reproducing.en.md).
 
-Verification performed during import includes 60 fits in a paired ablation on 15 six-layer rings, 73 mechanism pairs on 58 synthetic inputs (146 fits), and geometry diagnostics for all 64 shell inputs. All 30 normal-arm predictions in the six-layer replay match the archived per-point label IDs. Known failures remain in the records. The full 1,614-input release cohort, all real-data fits, and third-party algorithms were not rerun.
+Verification performed during the 2026-12-02 import includes 60 fits in a paired ablation on 15 six-layer rings, 73 mechanism pairs on 58 synthetic inputs (146 fits), and geometry diagnostics for all 64 shell inputs. All 30 normal-arm predictions in the six-layer replay match the archived per-point label IDs. Known failures remain in the records. The full 1,614-input release cohort, all real-data fits, and third-party algorithms were not rerun.
 
 ## Research scope
 
@@ -95,3 +95,9 @@ The technical review retains historical paired comparisons, new held-out scans, 
 ## License and materials
 
 The [MIT License](LICENSE) added when the repository was created is retained. Third-party code, data, and publications require separate checks of their own terms; this repository's license does not grant redistribution rights over them. Real cytometry coordinates, original scans, and bulk measurement archives are omitted. The Hou method port and related runners are withheld because their redistribution basis has not been established. The [file-level selection record](docs/source-import.json) lists original archive hashes, source paths, and exclusion reasons.
+
+## Experiment increment checked on 2026-12-10
+
+The [CTCEHC and independent DVIOC reconstruction comparisons](research/extensions/2026-12-03/README.en.md) add canonical per-case scores, protocols, implementations, CSV/SVG/PDF frontier materials and bounded-replay records. The six IDP 0.3.0 core modules are unchanged.
+
+The increment supplies 529 generated inputs and 13,249 predictions for in-repository rescoring and selected-case replay. The full local source audit also checked measured inputs; measured scan/cell coordinates and point predictions remain withheld. These two verification scopes are distinguished in the increment overview.

@@ -23,3 +23,9 @@ Real per-point cytometry coordinates, original scans, bulk mixed-input archives,
 The reviewer package's synthetic rings, synthetic shells, synthetic examples, and score tables are retained. To refit external shape or measured datasets, obtain the original files from their publishers and follow the applicable terms. See [source-import.json](source-import.json) for file-level exclusions.
 
 Per-point predictions/source indices and detailed JSON traces for real inputs were additionally excluded after automatic upload review. Renaming, compression, or encoding was not used to circumvent that decision. Aggregate and case-level scores are retained; excluded originals remain unchanged in the local source ZIPs.
+
+## CTCEHC and DVIOC reconstruction increment
+
+The CTCEHC adaptation imported on 2026-12-10 retains its [upstream BSD-3-Clause license](../research/extensions/2026-12-03/ctcehc/LICENSE.upstream), attribution, substituted-MST details and merge semantics. It has a documented redistribution basis; the previously withheld Hou method port remains excluded. The independent DVIOC reconstruction is project-side code, not author code.
+
+Optional research dependencies also include NetworkX and Numba, installed separately rather than copied. External benchmark coordinates, associated point predictions and the script embedding compressed benchmark coordinates are withheld. Existing exclusions of measured point-level materials remain in effect. See [SOURCE_IMPORT.json](../research/extensions/2026-12-03/SOURCE_IMPORT.json) for file-level decisions.

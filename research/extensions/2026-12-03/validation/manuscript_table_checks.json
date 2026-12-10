@@ -1,0 +1,571 @@
+{
+  "table_cells_checked": 107,
+  "numeric_mismatches": [],
+  "checks": [
+    {
+      "location": "Table8 row1 archive",
+      "manuscript": "369",
+      "recomputed": 369.0
+    },
+    {
+      "location": "Table8 row1 specialist",
+      "manuscript": "215",
+      "recomputed": 215.0
+    },
+    {
+      "location": "Table8 row1 Hou",
+      "manuscript": "126",
+      "recomputed": 126.0
+    },
+    {
+      "location": "Table8 row1 CTCEHC_fixed_K1",
+      "manuscript": "262",
+      "recomputed": 262.0
+    },
+    {
+      "location": "Table8 row1 CTCEHC_known_K",
+      "manuscript": "262",
+      "recomputed": 262.0
+    },
+    {
+      "location": "Table8 row2 archive",
+      "manuscript": "0.4685",
+      "recomputed": 0.4685185185185185
+    },
+    {
+      "location": "Table8 row2 specialist",
+      "manuscript": "0.8062",
+      "recomputed": 0.8061795491143317
+    },
+    {
+      "location": "Table8 row2 Hou",
+      "manuscript": "0.1017",
+      "recomputed": 0.1017018437791185
+    },
+    {
+      "location": "Table8 row2 CTCEHC_fixed_K1",
+      "manuscript": "0.0000",
+      "recomputed": 0.0
+    },
+    {
+      "location": "Table8 row2 CTCEHC_known_K",
+      "manuscript": "0.0078",
+      "recomputed": 0.0077669384892047
+    },
+    {
+      "location": "Table8 row3 archive",
+      "manuscript": "0.8661",
+      "recomputed": 0.8661338916143904
+    },
+    {
+      "location": "Table8 row3 specialist",
+      "manuscript": "0.9922",
+      "recomputed": 0.9922152689281525
+    },
+    {
+      "location": "Table8 row3 Hou",
+      "manuscript": "0.8628",
+      "recomputed": 0.8627945154782811
+    },
+    {
+      "location": "Table8 row3 CTCEHC_fixed_K1",
+      "manuscript": "0.9654",
+      "recomputed": 0.9653864334001012
+    },
+    {
+      "location": "Table8 row3 CTCEHC_known_K",
+      "manuscript": "0.9985",
+      "recomputed": 0.9985430882882048
+    },
+    {
+      "location": "Table8 row4 archive",
+      "manuscript": "0.0000",
+      "recomputed": 0.0
+    },
+    {
+      "location": "Table8 row4 specialist",
+      "manuscript": "0.0939",
+      "recomputed": 0.0939217293123543
+    },
+    {
+      "location": "Table8 row4 Hou",
+      "manuscript": "0.0510",
+      "recomputed": 0.0509966859693905
+    },
+    {
+      "location": "Table8 row4 CTCEHC_fixed_K1",
+      "manuscript": "0.0029",
+      "recomputed": 0.0028935185185185
+    },
+    {
+      "location": "Table8 row4 CTCEHC_known_K",
+      "manuscript": "0.0233",
+      "recomputed": 0.0232678513007725
+    },
+    {
+      "location": "Table8 row5 archive",
+      "manuscript": "0.7222",
+      "recomputed": 0.7222222222222222
+    },
+    {
+      "location": "Table8 row5 specialist",
+      "manuscript": "0.7656",
+      "recomputed": 0.7655774631246118
+    },
+    {
+      "location": "Table8 row5 Hou",
+      "manuscript": "0.5398",
+      "recomputed": 0.5398396677511584
+    },
+    {
+      "location": "Table8 row5 CTCEHC_fixed_K1",
+      "manuscript": "0.1667",
+      "recomputed": 0.1666666666666666
+    },
+    {
+      "location": "Table8 row5 CTCEHC_known_K",
+      "manuscript": "0.1667",
+      "recomputed": 0.1666666666666666
+    },
+    {
+      "location": "Table8 row6 archive",
+      "manuscript": "0.5000",
+      "recomputed": 0.5
+    },
+    {
+      "location": "Table8 row6 specialist",
+      "manuscript": "0.5958",
+      "recomputed": 0.5958333333333333
+    },
+    {
+      "location": "Table8 row6 Hou",
+      "manuscript": "0.4730",
+      "recomputed": 0.4729729729729729
+    },
+    {
+      "location": "Table8 row6 CTCEHC_fixed_K1",
+      "manuscript": "0.1250",
+      "recomputed": 0.125
+    },
+    {
+      "location": "Table8 row6 CTCEHC_known_K",
+      "manuscript": "0.1436",
+      "recomputed": 0.1436170212765957
+    },
+    {
+      "location": "Table8 row7 archive",
+      "manuscript": "0.9367",
+      "recomputed": 0.9366661514562024
+    },
+    {
+      "location": "Table8 row7 specialist",
+      "manuscript": "0.9870",
+      "recomputed": 0.9869979091722878
+    },
+    {
+      "location": "Table8 row7 Hou",
+      "manuscript": "0.8322",
+      "recomputed": 0.8322312871908014
+    },
+    {
+      "location": "Table8 row7 CTCEHC_fixed_K1",
+      "manuscript": "0.9993",
+      "recomputed": 0.9992738843147184
+    },
+    {
+      "location": "Table8 row7 CTCEHC_known_K",
+      "manuscript": "0.9993",
+      "recomputed": 0.9992738843147184
+    },
+    {
+      "location": "Table8 row8 archive",
+      "manuscript": "0.0000",
+      "recomputed": 0.0
+    },
+    {
+      "location": "Table8 row8 specialist",
+      "manuscript": "0.1952",
+      "recomputed": 0.1952424253337174
+    },
+    {
+      "location": "Table8 row8 Hou",
+      "manuscript": "0.4499",
+      "recomputed": 0.4498510019851964
+    },
+    {
+      "location": "Table8 row8 CTCEHC_fixed_K1",
+      "manuscript": "0.0000",
+      "recomputed": 0.0
+    },
+    {
+      "location": "Table8 row8 CTCEHC_known_K",
+      "manuscript": "0.2990",
+      "recomputed": 0.2990021477920369
+    },
+    {
+      "location": "Table8 row9 archive",
+      "manuscript": "0.0000",
+      "recomputed": 0.0
+    },
+    {
+      "location": "Table8 row9 specialist",
+      "manuscript": "0.0062",
+      "recomputed": 0.0061689635267059
+    },
+    {
+      "location": "Table8 row9 Hou",
+      "manuscript": "0.6958",
+      "recomputed": 0.6958148906652408
+    },
+    {
+      "location": "Table8 row9 CTCEHC_fixed_K1",
+      "manuscript": "0.0000",
+      "recomputed": 0.0
+    },
+    {
+      "location": "Table8 row9 CTCEHC_known_K",
+      "manuscript": "0.7974",
+      "recomputed": 0.7973734719657253
+    },
+    {
+      "location": "Table9 jain gamma",
+      "manuscript": "0.8",
+      "recomputed": 0.8
+    },
+    {
+      "location": "Table9 jain lam",
+      "manuscript": "0.02",
+      "recomputed": 0.02
+    },
+    {
+      "location": "Table9 jain published_ari",
+      "manuscript": "1.0000",
+      "recomputed": 1.0
+    },
+    {
+      "location": "Table9 jain ari",
+      "manuscript": "0.9107",
+      "recomputed": 0.910742721700455
+    },
+    {
+      "location": "Table9 flame gamma",
+      "manuscript": "1",
+      "recomputed": 1.0
+    },
+    {
+      "location": "Table9 flame lam",
+      "manuscript": "0.08",
+      "recomputed": 0.08
+    },
+    {
+      "location": "Table9 flame published_ari",
+      "manuscript": "1.0000",
+      "recomputed": 1.0
+    },
+    {
+      "location": "Table9 flame ari",
+      "manuscript": "0.4815",
+      "recomputed": 0.4815346854361839
+    },
+    {
+      "location": "Table9 3-spiral gamma",
+      "manuscript": "0.5",
+      "recomputed": 0.5
+    },
+    {
+      "location": "Table9 3-spiral lam",
+      "manuscript": "0.05",
+      "recomputed": 0.05
+    },
+    {
+      "location": "Table9 3-spiral published_ari",
+      "manuscript": "1.0000",
+      "recomputed": 1.0
+    },
+    {
+      "location": "Table9 3-spiral ari",
+      "manuscript": "1.0000",
+      "recomputed": 1.0
+    },
+    {
+      "location": "Table9 wine gamma",
+      "manuscript": "1.5",
+      "recomputed": 1.5
+    },
+    {
+      "location": "Table9 wine lam",
+      "manuscript": "0.6",
+      "recomputed": 0.6
+    },
+    {
+      "location": "Table9 wine published_ari",
+      "manuscript": "0.8951",
+      "recomputed": 0.8951
+    },
+    {
+      "location": "Table9 wine ari",
+      "manuscript": "0.4286",
+      "recomputed": 0.4286116299537603
+    },
+    {
+      "location": "Table10 rings90 archive",
+      "manuscript": "0.4667",
+      "recomputed": 0.4666666666666667
+    },
+    {
+      "location": "Table10 rings90 specialist",
+      "manuscript": "0.7988",
+      "recomputed": 0.7987891737891737
+    },
+    {
+      "location": "Table10 rings90 G_g0.22_l6_k10 rare_iou",
+      "manuscript": "0.1257",
+      "recomputed": 0.1257262164124909
+    },
+    {
+      "location": "Table10 rings90 G_g0.22_l6_k10 coverage",
+      "manuscript": "0.4934",
+      "recomputed": 0.4934069611780455
+    },
+    {
+      "location": "Table10 rings90 G_g2_l0.6_k10 rare_iou",
+      "manuscript": "0.1371",
+      "recomputed": 0.1370898777148776
+    },
+    {
+      "location": "Table10 rings90 G_g2_l0.6_k10 coverage",
+      "manuscript": "0.2873",
+      "recomputed": 0.2872535456727061
+    },
+    {
+      "location": "Table10 shell archive",
+      "manuscript": "0.0000",
+      "recomputed": 0.0
+    },
+    {
+      "location": "Table10 shell specialist",
+      "manuscript": "0.0913",
+      "recomputed": 0.0913286422523554
+    },
+    {
+      "location": "Table10 shell G_g0.22_l6_k10 rare_iou",
+      "manuscript": "0.1162",
+      "recomputed": 0.1161728609012102
+    },
+    {
+      "location": "Table10 shell G_g0.22_l6_k10 coverage",
+      "manuscript": "0.7379",
+      "recomputed": 0.7379070225440875
+    },
+    {
+      "location": "Table10 shell G_g2_l0.6_k10 rare_iou",
+      "manuscript": "0.0495",
+      "recomputed": 0.0495016541659579
+    },
+    {
+      "location": "Table10 shell G_g2_l0.6_k10 coverage",
+      "manuscript": "0.6771",
+      "recomputed": 0.6771313003759601
+    },
+    {
+      "location": "Table10 lidar12 archive",
+      "manuscript": "0.2500",
+      "recomputed": 0.25
+    },
+    {
+      "location": "Table10 lidar12 specialist",
+      "manuscript": "0.3958",
+      "recomputed": 0.3958333333333333
+    },
+    {
+      "location": "Table10 lidar12 G_g0.22_l6_k10 rare_iou",
+      "manuscript": "0.4424",
+      "recomputed": 0.4423706288784008
+    },
+    {
+      "location": "Table10 lidar12 G_g0.22_l6_k10 coverage",
+      "manuscript": "0.7844",
+      "recomputed": 0.7844299381406415
+    },
+    {
+      "location": "Table10 lidar12 G_g2_l0.6_k10 rare_iou",
+      "manuscript": "0.0642",
+      "recomputed": 0.0642493638676844
+    },
+    {
+      "location": "Table10 lidar12 G_g2_l0.6_k10 coverage",
+      "manuscript": "0.2731",
+      "recomputed": 0.2731125910110195
+    },
+    {
+      "location": "Table10 lidar8 archive",
+      "manuscript": "0.1250",
+      "recomputed": 0.125
+    },
+    {
+      "location": "Table10 lidar8 specialist",
+      "manuscript": "0.1875",
+      "recomputed": 0.1875
+    },
+    {
+      "location": "Table10 lidar8 G_g0.22_l6_k10 rare_iou",
+      "manuscript": "0.1086",
+      "recomputed": 0.1086196931483816
+    },
+    {
+      "location": "Table10 lidar8 G_g0.22_l6_k10 coverage",
+      "manuscript": "0.3533",
+      "recomputed": 0.3533098371885879
+    },
+    {
+      "location": "Table10 lidar8 G_g2_l0.6_k10 rare_iou",
+      "manuscript": "0.0000",
+      "recomputed": 0.0
+    },
+    {
+      "location": "Table10 lidar8 G_g2_l0.6_k10 coverage",
+      "manuscript": "0.2375",
+      "recomputed": 0.2375015511110204
+    },
+    {
+      "location": "Table10 cd4cd8 archive",
+      "manuscript": "0.8329",
+      "recomputed": 0.832922658403157
+    },
+    {
+      "location": "Table10 cd4cd8 specialist",
+      "manuscript": "0.9925",
+      "recomputed": 0.9924923859702536
+    },
+    {
+      "location": "Table10 cd4cd8 G_g0.22_l6_k10 rare_iou",
+      "manuscript": "0.6076",
+      "recomputed": 0.6075739474450904
+    },
+    {
+      "location": "Table10 cd4cd8 G_g0.22_l6_k10 coverage",
+      "manuscript": "0.6841",
+      "recomputed": 0.68408203125
+    },
+    {
+      "location": "Table10 cd4cd8 G_g2_l0.6_k10 rare_iou",
+      "manuscript": "0.1988",
+      "recomputed": 0.1988055530290521
+    },
+    {
+      "location": "Table10 cd4cd8 G_g2_l0.6_k10 coverage",
+      "manuscript": "0.4856",
+      "recomputed": 0.4855794270833333
+    },
+    {
+      "location": "Table10 external_binary_novel16 archive",
+      "manuscript": "0.9367",
+      "recomputed": 0.9366661514562024
+    },
+    {
+      "location": "Table10 external_binary_novel16 specialist",
+      "manuscript": "0.9859",
+      "recomputed": 0.9859367855027574
+    },
+    {
+      "location": "Table10 external_binary_novel16 G_g0.22_l6_k10 rare_iou",
+      "manuscript": "0.5000",
+      "recomputed": 0.5000457816426467
+    },
+    {
+      "location": "Table10 external_binary_novel16 G_g0.22_l6_k10 coverage",
+      "manuscript": "0.5378",
+      "recomputed": 0.537811279296875
+    },
+    {
+      "location": "Table10 external_binary_novel16 G_g2_l0.6_k10 rare_iou",
+      "manuscript": "0.1881",
+      "recomputed": 0.1881003670810917
+    },
+    {
+      "location": "Table10 external_binary_novel16 G_g2_l0.6_k10 coverage",
+      "manuscript": "0.3914",
+      "recomputed": 0.391448974609375
+    },
+    {
+      "location": "Table10 external_four_subtypes_novel16 archive",
+      "manuscript": "0.0000",
+      "recomputed": 0.0
+    },
+    {
+      "location": "Table10 external_four_subtypes_novel16 specialist",
+      "manuscript": "0.1952",
+      "recomputed": 0.1952424253337174
+    },
+    {
+      "location": "Table10 external_four_subtypes_novel16 G_g0.22_l6_k10 rare_iou",
+      "manuscript": "0.1706",
+      "recomputed": 0.1705678630516992
+    },
+    {
+      "location": "Table10 external_four_subtypes_novel16 G_g0.22_l6_k10 coverage",
+      "manuscript": "0.7502",
+      "recomputed": 0.750152587890625
+    },
+    {
+      "location": "Table10 external_four_subtypes_novel16 G_g2_l0.6_k10 rare_iou",
+      "manuscript": "0.0820",
+      "recomputed": 0.0820253564122235
+    },
+    {
+      "location": "Table10 external_four_subtypes_novel16 G_g2_l0.6_k10 coverage",
+      "manuscript": "0.7501",
+      "recomputed": 0.7501220703125
+    },
+    {
+      "location": "Table10 single archive",
+      "manuscript": "367",
+      "recomputed": 367.0
+    },
+    {
+      "location": "Table10 single specialist",
+      "manuscript": "214",
+      "recomputed": 214.0
+    },
+    {
+      "location": "Table10 single G_g0.22_l6_k10 exact",
+      "manuscript": "63",
+      "recomputed": 63.0
+    },
+    {
+      "location": "Table10 single G_g2_l0.6_k10 exact",
+      "manuscript": "262",
+      "recomputed": 262.0
+    }
+  ],
+  "figure1a_settings": 109,
+  "figure1a_without_reference_count": 108,
+  "figure1a_frontier": [
+    {
+      "method": "IDP",
+      "config": "archive",
+      "single_fidelity": 0.984,
+      "rare_iou": 0.4685185185185185,
+      "reference_count_supplied": false,
+      "front": true
+    },
+    {
+      "method": "IDP",
+      "config": "specialist",
+      "single_fidelity": 0.5733333333333334,
+      "rare_iou": 0.8061795491143317,
+      "reference_count_supplied": false,
+      "front": true
+    },
+    {
+      "method": "ADP",
+      "config": 5.0,
+      "single_fidelity": 1.0,
+      "rare_iou": 0.0,
+      "reference_count_supplied": false,
+      "front": true
+    }
+  ],
+  "figure1b_settings": 70,
+  "figure1b_frontier_verified_in": "verification.json"
+}

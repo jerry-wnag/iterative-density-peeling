@@ -1,0 +1,38 @@
+[
+  {
+    "case": "historical_fresh__quad_iid_01",
+    "group": "iid",
+    "n": 664,
+    "K": 4,
+    "prelim_equal": true,
+    "exact_numeric_equal": true,
+    "partition_equal": true
+  },
+  {
+    "case": "historical_fresh__quad_regular_00",
+    "group": "regular",
+    "n": 664,
+    "K": 4,
+    "prelim_equal": true,
+    "exact_numeric_equal": true,
+    "partition_equal": true
+  },
+  {
+    "case": "sheared_curve_2d_g0_c0_r0",
+    "group": "shell",
+    "n": 316,
+    "K": 4,
+    "prelim_equal": true,
+    "exact_numeric_equal": true,
+    "partition_equal": true
+  },
+  {
+    "case": "historical_fresh__ring_small_00",
+    "group": "single",
+    "n": 16,
+    "K": 1,
+    "prelim_equal": true,
+    "exact_numeric_equal": true,
+    "partition_equal": true
+  }
+]

@@ -23,3 +23,9 @@
 审稿包自带的合成环、合成壳层、合成示例和结果表被保留。外部形状、测量数据的原始文件如需重拟合，应从原发布者获取并遵守相应条件。逐文件排除清单见 [source-import.json](source-import.json)。
 
 真实输入的逐点预测/来源索引和详细 JSON 诊断轨迹在自动上传审查后进一步排除；不通过更名、压缩或编码绕过该取舍。聚合与案例级分数保留，排除项目原件在本地原 ZIP 中不变。
+
+## CTCEHC 与 DVIOC 重建增量
+
+2026-12-10 加入的 CTCEHC 第三方适配附有 [BSD-3-Clause 上游许可](../research/extensions/2026-12-03/ctcehc/LICENSE.upstream)，并保留归属、替代 MST 和合并规则的说明。它与此前因未核清再分发依据而排除的 Hou 方法移植不同。独立 DVIOC 重建属于项目侧实现，不能当作作者原代码。
+
+研究依赖另含 NetworkX 与 Numba，均由使用者安装；不复制依赖库。增量的外部基准坐标、对应逐点预测，以及嵌入压缩基准坐标的脚本未再分发。真实测量逐点资料延续既有排除范围。完整文件取舍见 [SOURCE_IMPORT.json](../research/extensions/2026-12-03/SOURCE_IMPORT.json)。

@@ -15,3 +15,7 @@ The [repository reproduction guide](../../docs/reproducing.en.md) describes work
 Comparison JSON audit records, real-cytometry per-point diagnostic tables, and natural-target stage details are also excluded to avoid uploading fine-grained indices for measured inputs. Retained case-level scores support descriptive paired comparisons. Verification procedures in the source README that need those detailed records still require the local original package; those records are not fully supplied here.
 
 A full English translation of the original Chinese package description is available in [Original package overview](README_source.en.md). It describes the source ZIP, with its original scope and prerequisites.
+
+## Experiment increments dated 2026-12-03
+
+The [CTCEHC and independent DVIOC reconstruction comparisons](../extensions/2026-12-03/README.en.md) are stored separately, with canonical scores, distributable implementations, generated-data reproduction assets and Figure 1 coordinates. The existing directory and its earlier-stage source records remain intact. Reconstruction results are distinguished from the authors' implementation.

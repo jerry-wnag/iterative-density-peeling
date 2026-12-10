@@ -1,0 +1,17 @@
+name,scaling,mode,ari,clusters
+jain,raw,archive,0.0,1
+jain,raw,specialist,1.0,2
+jain,minmax,archive,0.0,1
+jain,minmax,specialist,0.9760456408388555,3
+flame,raw,archive,0.0,1
+flame,raw,specialist,0.0,1
+flame,minmax,archive,0.0,1
+flame,minmax,specialist,0.0,1
+3-spiral,raw,archive,1.0,3
+3-spiral,raw,specialist,1.0,3
+3-spiral,minmax,archive,1.0,3
+3-spiral,minmax,specialist,1.0,3
+wine,raw,archive,0.0,1
+wine,raw,specialist,0.006098792415482016,2
+wine,minmax,archive,0.0,1
+wine,minmax,specialist,0.0,1
