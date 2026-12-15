@@ -1,3 +1,11 @@
+# IDP V2 · Five-layer radial peeling
+
+**[V2 guide and reproduction](radial_v2/README.en.md)** · [Implementation](radial_v2/radial_virtual.py) · [Synthetic benchmark](radial_v2/benchmark.py)
+
+Version 2.0.0 is a standalone implementation in `radial_v2/` for five nested layers in 2D with a known origin. Use that directory for installation and testing. The frozen 0.3.0 documentation follows.
+
+---
+
 <p align="center">
   <img src="assets/idp-banner.svg" alt="IDP — Iterative Density Peeling" width="960">
 </p>

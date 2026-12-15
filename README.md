@@ -1,3 +1,11 @@
+# IDP V2 · 五层径向剥离
+
+**[第二版使用说明与复现](radial_v2/README.md)** · [主程序](radial_v2/radial_virtual.py) · [合成测试](radial_v2/benchmark.py)
+
+本分支的 v2.0.0 在 `radial_v2/` 独立运行，适用于原点已知的二维五层嵌套点簇。运行 `cd radial_v2` 后，按第二版说明安装和测试。以下保留冻结的 0.3.0 文档。
+
+---
+
 <p align="center">
   <img src="assets/idp-banner.svg" alt="IDP — Iterative Density Peeling" width="960">
 </p>
