@@ -4,9 +4,14 @@
 
 **Iterative Density Peeling** 将散点按由内向外的层序分簇。给定共同中心和层数 K，即使某一层缺了一段弧，或不同层的全局半径范围有重叠，算法仍可利用相邻角度的观测推断层号。
 
-当前二维实验版 **T** 在建立初始参考窗口时检查相邻密度带。左右邻角都能看到分开的双带时，保留窄间隙。如果一条轨迹能解释两组点，则暂缓把它们计作两层。下图中两对点的径向间距接近，左图的点来自同一层，右图的点来自不同层。
+<a href="assets/idp-68-grid.png">
+  <picture>
+    <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/jerry-wnag/iterative-density-peeling/main/assets/idp-68-grid.png">
+    <img src="assets/idp-68-wide.png" width="100%" alt="第 68 号样本的 934 个点在 16、32、64 和 128 等分扇区中的等比例径向投影">
+  </picture>
+</a>
 
-![合成样本中同层位移与相邻双层的区别](radial_t/examples.png)
+**第 68 号样本 · 934 个点**　每个点沿自身半径画满所在扇区，颜色越深，重叠的弧线越多。橙色十字标出共同原点。四图共用比例尺，未做径向平滑，也未按层号着色。T 版采用 **128 等分**，每个扇区为 2.8125°。[放大查看](assets/idp-68-grid.png) · [原始坐标](https://github.com/jerry-wnag/iterative-density-peeling/blob/v2.0.0/radial_v2/examples/sample68.csv)
 
 ## 快速运行
 
@@ -31,6 +36,12 @@ def cluster(xy, center, k):
 ```
 
 角度以周为单位。返回值按输入顺序排列，层号为 1 至 K，0 表示未决。可指定 `mode="B"` 或 `mode="V"` 做对照。
+
+## T 版如何区分相邻密度带
+
+当前二维实验版 **T** 在建立初始参考窗口时检查相邻密度带。左右邻角都能看到分开的双带时，保留窄间隙。如果一条轨迹能解释两组点，则暂缓把它们计作两层。下图中两对点的径向间距接近，左图的点来自同一层，右图的点来自不同层。
+
+![合成样本中同层位移与相邻双层的区别](radial_t/examples.png)
 
 ## 二维验证
 

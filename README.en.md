@@ -4,9 +4,14 @@
 
 **Iterative Density Peeling** assigns points to ordered layers around a supplied center. It takes the layer count K as input and uses observations at nearby angles to handle missing arcs and overlapping radial ranges.
 
-The latest 2D experiment, **T**, checks the initial reference windows. Two bands that reappear on both sides support separate layers. If a single trajectory explains both groups, T defers counting them as separate layers. In the synthetic examples below, similar radial gaps arise from motion within one layer (left) and from two distinct layers (right).
+<a href="assets/idp-68-grid.png">
+  <picture>
+    <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/jerry-wnag/iterative-density-peeling/main/assets/idp-68-grid.png">
+    <img src="assets/idp-68-wide.png" width="100%" alt="Sample 68 projected into 16, 32, 64 and 128 angular sectors at a common scale">
+  </picture>
+</a>
 
-![Two similar gaps with different layer assignments](radial_t/examples.png)
+**Sample 68 · 934 points.** Each point traces an arc at its measured radius across one sector. The orange cross marks the common origin. Darker arcs indicate more overlap. All four views use the same scale and no layer labels or radial smoothing. T uses **128 sectors** (2.8125° each). [Enlarge](assets/idp-68-grid.png) · [Source coordinates](https://github.com/jerry-wnag/iterative-density-peeling/blob/v2.0.0/radial_v2/examples/sample68.csv)
 
 ## Quick start
 
@@ -31,6 +36,12 @@ def cluster(xy, center, k):
 ```
 
 Angles are measured in turns. The result preserves input order. Labels run from 1 to K, with 0 for unresolved points. Use `mode="B"` or `mode="V"` for comparisons.
+
+## How T checks adjacent bands
+
+The latest 2D experiment, **T**, checks the initial reference windows. Two bands that reappear on both sides support separate layers. If a single trajectory explains both groups, T defers counting them as separate layers. In the synthetic examples below, similar radial gaps arise from motion within one layer (left) and from two distinct layers (right).
+
+![Two similar gaps with different layer assignments](radial_t/examples.png)
 
 ## 2D evaluation
 
