@@ -1,3 +1,11 @@
+# IDP v3.0.0 · Adaptive multilayer radial clustering
+
+[English guide and example](radial_v3/README.en.md) · [简体中文](radial_v3/README.md) · [B source code](radial_v3/idp_radial/) · [Evaluation](research/extensions/2026-12-16/README.en.md) · [Previous release v2.0.0](https://github.com/jerry-wnag/iterative-density-peeling/releases/tag/v2.0.0)
+
+Given a common origin and layer count, variant B recovers nested contours with adaptive bands and reserved layer ranks across 128 sectors. Run `python -m pip install .` and `python example.py` inside `radial_v3/`. The frozen 0.3.0 guide follows.
+
+---
+
 <p align="center">
   <img src="assets/idp-banner.svg" alt="IDP — Iterative Density Peeling" width="960">
 </p>

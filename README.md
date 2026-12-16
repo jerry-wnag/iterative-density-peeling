@@ -1,3 +1,11 @@
+# IDP v3.0.0 · 自适应多层径向聚类
+
+[中文简介与示例](radial_v3/README.md) · [English](radial_v3/README.en.md) · [B 版源码](radial_v3/idp_radial/) · [逐例验证](research/extensions/2026-12-16/README.md) · [上一版 v2.0.0](https://github.com/jerry-wnag/iterative-density-peeling/releases/tag/v2.0.0)
+
+在共同原点和层数已知时，B 版通过 128 个扇区的自适应径向带与层号占位恢复嵌套轮廓。请在 `radial_v3/` 下运行 `python -m pip install .` 和 `python example.py`。下方保留冻结版 0.3.0 的使用说明。
+
+---
+
 <p align="center">
   <img src="assets/idp-banner.svg" alt="IDP — Iterative Density Peeling" width="960">
 </p>

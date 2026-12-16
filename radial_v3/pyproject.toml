@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "idp-radial"
+version = "3.0.0"
+description = "Known-K radial clustering of nested point sets with adaptive sector widths"
+readme = "README.en.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23"]
+
+[project.optional-dependencies]
+benchmark = ["scipy>=1.9"]
+
+[tool.setuptools.packages.find]
+include = ["idp_radial*"]
