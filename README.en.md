@@ -1,113 +1,59 @@
-# IDP v3.0.0 · Adaptive multilayer radial clustering
+# IDP · Clustering nested contours in 2D
 
-[English guide and example](radial_v3/README.en.md) · [简体中文](radial_v3/README.md) · [B source code](radial_v3/idp_radial/) · [Evaluation](research/extensions/2026-12-16/README.en.md) · [Previous release v2.0.0](https://github.com/jerry-wnag/iterative-density-peeling/releases/tag/v2.0.0)
+[简体中文](README.md) · **English** · [T source](radial_t/) · [Results](radial_t/means.csv) · [Stable release v3.0.0](https://github.com/jerry-wnag/iterative-density-peeling/releases/tag/v3.0.0)
 
-Given a common origin and layer count, variant B recovers nested contours with adaptive bands and reserved layer ranks across 128 sectors. Run `python -m pip install .` and `python example.py` inside `radial_v3/`. The frozen 0.3.0 guide follows.
+**Iterative Density Peeling** assigns points to ordered layers around a supplied center. It takes the layer count K as input and uses observations at nearby angles to handle missing arcs and overlapping radial ranges.
 
----
+The latest 2D experiment, **T**, checks the initial reference windows. Two bands that reappear on both sides support separate layers. If a single trajectory explains both groups, T defers counting them as separate layers. In the synthetic examples below, similar radial gaps arise from motion within one layer (left) and from two distinct layers (right).
 
-<p align="center">
-  <img src="assets/idp-banner.svg" alt="IDP — Iterative Density Peeling" width="960">
-</p>
-
-# IDP 0.3.0
-
-[简体中文](README.md) | **English**
-
-**Iterative Density Peeling**
-
-**Keywords:** iterative density peeling · density contrast · rare-cluster recovery · density imbalance · point-cloud clustering · minimum spanning trees · nearest neighbors · reproducible research.
-
-Screening for rare geometric structures in point clouds with imbalanced sampling densities. IDP first seeks reproducible density layers, then checks spatial gaps. When a strict-majority backbone satisfies the geometric certificate, it is peeled away and neighborhoods and partitions are recomputed on the residual points.
-
-[Quick start](#quick-start) · [Algorithm overview](docs/algorithm.en.md) · [Reproduction guide](docs/reproducing.en.md) · [Technical review (Chinese original)](docs/review/IDP_0.3.0_technical_review.docx) · [Provenance and verification](docs/import-status.en.md) · [New experiments](research/extensions/2026-12-03/README.en.md)
-
-**Frozen implementation 0.3.0 · Python ≥ 3.10 · NumPy + SciPy**  
-Both operating points are retained. The core modules are byte-identical across three copies in the reviewer supplement and the latest comparison package.
-
-## Two complementary operating points
-
-| Operating point | Primary emphasis | Mechanism described in the technical review |
-| :--- | :--- | :--- |
-| **archive** | Default; emphasizes preservation of ordinary single-cluster inputs | Requires both nearest-neighbor relations of every point in a strict-majority component to be reciprocal, then checks the external gap |
-| **specialist** | Emphasizes rare-structure recovery | Uses tree-based distance and density certificates, retains established outer boundaries, and recursively checks the backbone interior |
-
-The user selects an operating point; both are maintained separately. Both assign every input point to a hard partition, with no dedicated noise-rejection label. Rare-cluster recovery and ordinary single-cluster preservation must be assessed together; a single ARI value does not capture this trade-off.
-
-## Algorithm flow
-
-1. **Density recursion**: Estimate log density from local neighborhood scales and use resampling to check KDE valleys before accepting a density split.
-2. **Spatial refinement**: Check bridge lengths and within-component scales on a Euclidean minimum spanning tree in the original coordinates.
-3. **Majority peeling**: Commit a backbone when its certificate holds, then recompute neighborhoods and partitions from the residual points themselves.
-
-The core is in [`idp/`](idp/). The default policy is `archive`; select `specialist` with the `policy` argument. Repository preparation preserved the core formulas and execution logic.
+![Two similar gaps with different layer assignments](radial_t/examples.png)
 
 ## Quick start
 
-Install from the repository root:
+Run from the repository root with Python 3.10 or later. T uses the bundled B implementation and NumPy.
 
 ```bash
-python -m pip install .
-python examples/quickstart.py
+python -m pip install "numpy>=1.23"
+python -m radial_t.example
+python -m unittest -v radial_t.test_t
 ```
+
+The [example](radial_t/example.py) removes 12 consecutive sectors from layer three, leaving 128, 128, 116, 128 and 128 points across five layers. For an N × 2 array and a shared center, use the following function.
 
 ```python
 import numpy as np
-from idp import fit, fit_predict
+from radial_t import predict
 
-square = np.array([[0., 0.], [0., 1.], [1., 0.], [1., 1.]])
-X = np.vstack((square, square + [12., 0.]))
-labels = fit_predict(X, seed=42)  # archive is the default
-result = fit(X, seed=42, policy="specialist")
-print(result.labels)
-print(result.stats.residual_refits)
+def cluster(xy, center, k):
+    x, y = (np.asarray(xy) - center).T
+    turns = np.arctan2(y, x) / (2 * np.pi)
+    return predict(turns, np.hypot(x, y), k=k)
 ```
 
-`X` is a finite real-valued matrix; output labels follow the input row order. `fit` also returns operation statistics. `use_spr=False` disables majority peeling for a computational ablation. The distribution name is `idp-spr-integrated`; the import name is `idp`.
+Angles are measured in turns. The result preserves input order. Labels run from 1 to K, with 0 for unresolved points. Use `mode="B"` or `mode="V"` for comparisons.
 
-## Verification and reproduction
+## 2D evaluation
 
-```bash
-python scripts/verify_sources.py
-python -m unittest discover -s tests -v
-python research/reviewer/reproduce.py --output manuscript_scores.json
-python research/reviewer/check_shell_geometry.py
-```
+| Condition and metric | Trials | B · release | V · deferred slots | T · angular checks |
+| --- | ---: | ---: | ---: | ---: |
+| Staggered occlusion, mIoU | 500 | 0.9950 | 0.9956 | 0.9956 |
+| Complex deformation, mIoU | 180 | 0.6750 | 0.7103 | 0.7119 |
+| Complex deformation, inner-layer IoU at 10% retention | 540 | 0.1684 | 0.3768 | 0.3774 |
+| New seeds, sparse-layer IoU across inner, middle and outer thinning | 540 | 0.1269 | 0.2879 | 0.2870 |
+| Circular OCT, nine layers, mIoU | 1 | 0.7317 | 0.5188 | 0.7317 |
+| Circular OCT, nine layers at 25% retention each, mIoU | 10 | 0.6443 | 0.5188 | 0.6280 |
 
-Reaggregating the reviewer scores requires only the Python standard library. Geometry checks and clustering require NumPy and SciPy. Full commands for the paired six-layer-ring ablation and residual-mechanism trace are in the [reproduction guide](docs/reproducing.en.md).
+T matches B on the full nine-layer scan. Sparse-layer performance on new seeds is close to V. All OCT trials use one scan, so they cannot establish generalization across patients. Incorrect centers, folds and changes in radial order can degrade performance.
 
-Verification performed during the 2026-12-02 import includes 60 fits in a paired ablation on 15 six-layer rings, 73 mechanism pairs on 58 synthetic inputs (146 fits), and geometry diagnostics for all 64 shell inputs. All 30 normal-arm predictions in the six-layer replay match the archived per-point label IDs. Known failures remain in the records. The full 1,614-input release cohort, all real-data fits, and third-party algorithms were not rerun.
+On new sparse synthetic inputs, 12,347 unambiguous candidate pairs did not co-occur in a sector. The local check decided 22.35% of these pairs, with 94.09% accuracy among decisions. Deferred windows still participate in downstream clustering.
 
-## Research scope
+[Paired results](radial_t/paired.csv) · [Decision audit](radial_t/decisions.csv) · [Method notes in Chinese](radial_t/README.md)
 
-IDP targets point sets with observable density or spatial structure under the chosen metric. Coordinate scaling changes neighborhoods and bridge lengths, and sampling gradients within one entity can cause over-splitting. Hard assignments do not directly provide background-noise rejection.
+## Versions
 
-The technical review retains historical paired comparisons, new held-out scans, and noncircular nested-shell results. On the noncircular shells, none of the compared settings completely recovered the rarest layer; historical regular-ring performance should not be generalized to arbitrary nested manifolds. See the [reviewer materials](research/reviewer/README.en.md), [latest comparison materials](research/comparison/README.en.md), and [import verification record](docs/import-status.en.md) for results, failures, and verification scope.
+- [Experimental 2D T](radial_t/verify.py) builds on [V's slot initialization](radial_t/initial.py).
+- [Stable 2D B v3.0.0](radial_v3/README.en.md) includes an installable package and [benchmark records](research/extensions/2026-12-16/README.en.md).
+- [v2.0.0](https://github.com/jerry-wnag/iterative-density-peeling/releases/tag/v2.0.0) contains the five-layer method.
+- [Frozen 0.3.0](https://github.com/jerry-wnag/iterative-density-peeling/blob/82c4aa716ef4484e6097c0d23cedde476d455499/README.en.md) remains in [idp/](idp/). Running `pip install .` at the repository root installs this historical package. [Algorithm](docs/algorithm.en.md) · [Reproduction guide](docs/reproducing.en.md)
 
-## Repository layout
-
-```text
-.
-├── README.md
-├── README.en.md
-├── pyproject.toml      # Original 0.3.0 installation configuration
-├── idp/                # Six frozen core modules
-├── examples/           # Minimal usage example
-├── tests/              # Per-point regression on synthetic examples
-├── scripts/            # Source and hash verification
-├── docs/               # Algorithm, reproduction, provenance, verification
-├── assets/             # Homepage artwork
-└── research/
-    ├── reviewer/       # Curated compact reviewer materials
-    └── comparison/     # Selected records and scripts from the latest comparison
-```
-
-## License and materials
-
-The [MIT License](LICENSE) added when the repository was created is retained. Third-party code, data, and publications require separate checks of their own terms; this repository's license does not grant redistribution rights over them. Real cytometry coordinates, original scans, and bulk measurement archives are omitted. The Hou method port and related runners are withheld because their redistribution basis has not been established. The [file-level selection record](docs/source-import.json) lists original archive hashes, source paths, and exclusion reasons.
-
-## Experiment increment checked on 2026-12-10
-
-The [CTCEHC and independent DVIOC reconstruction comparisons](research/extensions/2026-12-03/README.en.md) add canonical per-case scores, protocols, implementations, CSV/SVG/PDF frontier materials and bounded-replay records. The six IDP 0.3.0 core modules are unchanged.
-
-The increment supplies 529 generated inputs and 13,249 predictions for in-repository rescoring and selected-case replay. The full local source audit also checked measured inputs; measured scan/cell coordinates and point predictions remain withheld. These two verification scopes are distinguished in the increment overview.
+[MIT license](LICENSE) · [Third-party dependencies and data](docs/third-party.en.md)
