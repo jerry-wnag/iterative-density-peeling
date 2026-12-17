@@ -1,6 +1,6 @@
 # IDP · 二维嵌套轮廓聚类
 
-**简体中文** · [English](README.en.md) · [v3.1.0 源码](radial_v31/) · [实验结果](radial_v31/README.md) · [历史版 v3.0.0](https://github.com/jerry-wnag/iterative-density-peeling/releases/tag/v3.0.0)
+**简体中文** · [English](README.en.md) · [v3.2.0 源码](radial_partial/) · [实验结果](radial_partial/README.md) · [历史版 v3.1.0](https://github.com/jerry-wnag/iterative-density-peeling/releases/tag/v3.1.0)
 
 **Iterative Density Peeling** 将散点按由内向外的层序分簇。给定共同中心和层数 K，即使某一层缺了一段弧，或不同层的全局半径范围有重叠，算法仍可利用相邻角度的观测推断层号。
 
@@ -13,11 +13,18 @@
 
 **第 68 号样本 · 934 个点**　每个点沿自身半径画满所在扇区，颜色越深，重叠的弧线越多。橙色十字标出共同原点。四图共用比例尺，未做径向平滑，也未按层号着色。T 版采用 **128 等分**，每个扇区为 2.8125°。[放大查看](assets/idp-68-grid.png) · [原始坐标](https://github.com/jerry-wnag/iterative-density-peeling/blob/v2.0.0/radial_v2/examples/sample68.csv)
 
-## v3.1.0 · 自适应邻角
+## v3.2.0 · 多窗口层序约束
 
-对每条候选连边，算法分别向左右查找空隙。某一侧连续两个扇区没有足够的实测支撑时，该侧停止搜索。片段间的关系用于估计共同形变，再由 T 版确定物理层号。
+局部窗口即使缺少几层，也可以提供片段之间的相对层序。来自同一片段的观测共享层号变量，互相冲突的连接会被降权。新结果未通过一致性核验时，保留 v3.1.0 的判断。
 
-在 120 组稀有内层合成样本上，相比固定三邻角，最佳匹配稀有簇 IoU 从 **0.6857 提高到 0.6942**，分簇 ACC 从 88.68% 提高到 88.93%。平均提升较小，部分样本有退步。[方法、局限与对照](radial_v31/README.md) · [逐例结果](radial_v31/rare.csv)
+| 10–20 层合成嵌套 | 物理层号正确率，v3.1 → v3.2 | 分簇 ACC，v3.1 → v3.2 |
+| --- | ---: | ---: |
+| 240 组开发样本 | 80.78% → **91.93%** | 83.47% → **92.32%** |
+| 120 组同一生成机制的新种子样本 | 80.34% → **92.16%** | 83.25% → **92.27%** |
+
+物理层号按内外层序评分，分簇 ACC 允许一对一重排标签。七类等权的层号正确率从 83.95% 提升到 85.56%。906 组强回折只接纳了 2 组新结果，120 组稀有内层和 887 个真实来源条件全部沿用旧版。
+
+[算法与局限](radial_partial/README.md) · [710 号样本对照图](radial_partial/case710.png) · [新种子结果](radial_partial/data/new_summary.csv)
 
 ## 快速运行
 
@@ -25,13 +32,13 @@
 
 ```bash
 python -m pip install "numpy>=1.23" "scipy>=1.10"
-python -m unittest -v radial_v31.test_adaptive radial_t.test_t
-python -m radial_v31.benchmark --workers 4
+python -m unittest -v radial_partial.test_partial radial_v31.test_adaptive radial_t.test_t
+python -m radial_partial.example710
 ```
 
 ```python
 import numpy as np
-from radial_v31 import predict
+from radial_partial import predict
 
 def cluster(xy, center, k):
     x, y = (np.asarray(xy) - center).T
@@ -39,7 +46,13 @@ def cluster(xy, center, k):
     return predict(turns, np.hypot(x, y), k=k)
 ```
 
-角度以周为单位，返回值按输入顺序排列，层号为 1 至 K，0 表示未决。指定 `method="f3"` 可运行冻结对照。
+角度以周为单位，返回值按输入顺序排列，层号为 1 至 K，0 表示未决。指定 `details=True` 可查看是否采用了新层序及其原因。
+
+## v3.1.0 · 自适应邻角
+
+对每条候选连边，算法分别向左右查找空隙。某一侧连续两个扇区没有足够的实测支撑时，该侧停止搜索。片段间的关系用于估计共同形变，再由 T 版确定物理层号。
+
+在 120 组稀有内层合成样本上，相比固定三邻角，最佳匹配稀有簇 IoU 从 **0.6857 提高到 0.6942**，分簇 ACC 从 88.68% 提高到 88.93%。平均提升较小，部分样本有退步。[方法、局限与对照](radial_v31/README.md) · [逐例结果](radial_v31/rare.csv)
 
 ## T 版如何区分相邻密度带
 

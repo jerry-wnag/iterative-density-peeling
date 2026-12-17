@@ -1,6 +1,6 @@
 # IDP · Clustering nested contours in 2D
 
-[简体中文](README.md) · **English** · [v3.1.0 source](radial_v31/) · [Benchmarks](radial_v31/README.md) · [Previous release v3.0.0](https://github.com/jerry-wnag/iterative-density-peeling/releases/tag/v3.0.0)
+[简体中文](README.md) · **English** · [v3.2.0 source](radial_partial/) · [Benchmarks](radial_partial/README.md) · [Previous release v3.1.0](https://github.com/jerry-wnag/iterative-density-peeling/releases/tag/v3.1.0)
 
 **Iterative Density Peeling** assigns points to ordered layers around a supplied center. It takes the layer count K as input and uses observations at nearby angles to handle missing arcs and overlapping radial ranges.
 
@@ -13,11 +13,18 @@
 
 **Sample 68 · 934 points.** Each point traces an arc at its measured radius across one sector. The orange cross marks the common origin. Darker arcs indicate more overlap. All four views use the same scale and no layer labels or radial smoothing. T uses **128 sectors** (2.8125° each). [Enlarge](assets/idp-68-grid.png) · [Source coordinates](https://github.com/jerry-wnag/iterative-density-peeling/blob/v2.0.0/radial_v2/examples/sample68.csv)
 
-## v3.1.0 · Adaptive angular support
+## v3.2.0 · Multi-window layer ordering
 
-IDP checks for a gap on both sides of a proposed connection. Each side stops after two consecutive sectors without supporting measurements. The resulting fragments guide deformation correction before T assigns physical layer numbers.
+Partial windows can contribute relative layer positions even when several layers are missing. A shared variable connects observations from the same fragment. The solver downweights conflicting connections and keeps the v3.1.0 result if the new assignment fails consistency checks.
 
-On 120 synthetic cases with a sparse inner layer, best-match rare IoU changed from **0.6857 to 0.6942** versus the frozen three-sector limit. Clustering ACC changed from 88.68% to 88.93%. The gains are small and vary by case. [Methods, limitations and scores](radial_v31/README.md) · [Per-case results](radial_v31/rare.csv)
+| Synthetic contours with 10–20 layers | Rank accuracy, v3.1 → v3.2 | Clustering ACC, v3.1 → v3.2 |
+| --- | ---: | ---: |
+| 240 development cases | 80.78% → **91.93%** | 83.47% → **92.32%** |
+| 120 new cases from the same generators | 80.34% → **92.16%** | 83.25% → **92.27%** |
+
+Rank accuracy preserves physical layer order. Clustering ACC allows a one-to-one label permutation. Across seven equally weighted panels rank accuracy rose from 83.95% to 85.56%. The new assignment was accepted in only 2 of 906 strong-fold cases and none of the 120 rare-layer or 887 real-data conditions.
+
+[Methods and limitations](radial_partial/README.md) · [Case 710](radial_partial/case710.png) · [New-seed results](radial_partial/data/new_summary.csv)
 
 ## Quick start
 
@@ -25,13 +32,13 @@ Run from the repository root with Python 3.10 or later.
 
 ```bash
 python -m pip install "numpy>=1.23" "scipy>=1.10"
-python -m unittest -v radial_v31.test_adaptive radial_t.test_t
-python -m radial_v31.benchmark --workers 4
+python -m unittest -v radial_partial.test_partial radial_v31.test_adaptive radial_t.test_t
+python -m radial_partial.example710
 ```
 
 ```python
 import numpy as np
-from radial_v31 import predict
+from radial_partial import predict
 
 def cluster(xy, center, k):
     x, y = (np.asarray(xy) - center).T
@@ -39,7 +46,13 @@ def cluster(xy, center, k):
     return predict(turns, np.hypot(x, y), k=k)
 ```
 
-Angles are in turns. Predictions follow input order, from 1 to K, with 0 for unresolved points. Use `method="f3"` for the frozen control.
+Angles are in turns. Predictions follow input order, from 1 to K, with 0 for unresolved points. Use `details=True` to inspect the fallback decision.
+
+## v3.1.0 · Adaptive angular support
+
+IDP checks for a gap on both sides of a proposed connection. Each side stops after two consecutive sectors without supporting measurements. The resulting fragments guide deformation correction before T assigns physical layer numbers.
+
+On 120 synthetic cases with a sparse inner layer, best-match rare IoU changed from **0.6857 to 0.6942** versus the frozen three-sector limit. Clustering ACC changed from 88.68% to 88.93%. The gains are small and vary by case. [Methods, limitations and scores](radial_v31/README.md) · [Per-case results](radial_v31/rare.csv)
 
 ## How T checks adjacent bands
 
