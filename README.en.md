@@ -1,6 +1,6 @@
 # IDP · Clustering nested contours in 2D
 
-[简体中文](README.md) · **English** · [T source](radial_t/) · [Results](radial_t/means.csv) · [Stable release v3.0.0](https://github.com/jerry-wnag/iterative-density-peeling/releases/tag/v3.0.0)
+[简体中文](README.md) · **English** · [v3.1.0 source](radial_v31/) · [Benchmarks](radial_v31/README.md) · [Previous release v3.0.0](https://github.com/jerry-wnag/iterative-density-peeling/releases/tag/v3.0.0)
 
 **Iterative Density Peeling** assigns points to ordered layers around a supplied center. It takes the layer count K as input and uses observations at nearby angles to handle missing arcs and overlapping radial ranges.
 
@@ -13,21 +13,25 @@
 
 **Sample 68 · 934 points.** Each point traces an arc at its measured radius across one sector. The orange cross marks the common origin. Darker arcs indicate more overlap. All four views use the same scale and no layer labels or radial smoothing. T uses **128 sectors** (2.8125° each). [Enlarge](assets/idp-68-grid.png) · [Source coordinates](https://github.com/jerry-wnag/iterative-density-peeling/blob/v2.0.0/radial_v2/examples/sample68.csv)
 
+## v3.1.0 · Adaptive angular support
+
+IDP checks for a gap on both sides of a proposed connection. Each side stops after two consecutive sectors without supporting measurements. The resulting fragments guide deformation correction before T assigns physical layer numbers.
+
+On 120 synthetic cases with a sparse inner layer, best-match rare IoU changed from **0.6857 to 0.6942** versus the frozen three-sector limit. Clustering ACC changed from 88.68% to 88.93%. The gains are small and vary by case. [Methods, limitations and scores](radial_v31/README.md) · [Per-case results](radial_v31/rare.csv)
+
 ## Quick start
 
-Run from the repository root with Python 3.10 or later. T uses the bundled B implementation and NumPy.
+Run from the repository root with Python 3.10 or later.
 
 ```bash
-python -m pip install "numpy>=1.23"
-python -m radial_t.example
-python -m unittest -v radial_t.test_t
+python -m pip install "numpy>=1.23" "scipy>=1.10"
+python -m unittest -v radial_v31.test_adaptive radial_t.test_t
+python -m radial_v31.benchmark --workers 4
 ```
-
-The [example](radial_t/example.py) removes 12 consecutive sectors from layer three, leaving 128, 128, 116, 128 and 128 points across five layers. For an N × 2 array and a shared center, use the following function.
 
 ```python
 import numpy as np
-from radial_t import predict
+from radial_v31 import predict
 
 def cluster(xy, center, k):
     x, y = (np.asarray(xy) - center).T
@@ -35,15 +39,15 @@ def cluster(xy, center, k):
     return predict(turns, np.hypot(x, y), k=k)
 ```
 
-Angles are measured in turns. The result preserves input order. Labels run from 1 to K, with 0 for unresolved points. Use `mode="B"` or `mode="V"` for comparisons.
+Angles are in turns. Predictions follow input order, from 1 to K, with 0 for unresolved points. Use `method="f3"` for the frozen control.
 
 ## How T checks adjacent bands
 
-The latest 2D experiment, **T**, checks the initial reference windows. Two bands that reappear on both sides support separate layers. If a single trajectory explains both groups, T defers counting them as separate layers. In the synthetic examples below, similar radial gaps arise from motion within one layer (left) and from two distinct layers (right).
+The **T** module checks the initial reference windows. Two bands that reappear on both sides support separate layers. If a single trajectory explains both groups, T defers counting them as separate layers. In the synthetic examples below, similar radial gaps arise from motion within one layer (left) and from two distinct layers (right).
 
 ![Two similar gaps with different layer assignments](radial_t/examples.png)
 
-## 2D evaluation
+## Earlier B, V and T comparisons
 
 | Condition and metric | Trials | B · release | V · deferred slots | T · angular checks |
 | --- | ---: | ---: | ---: | ---: |

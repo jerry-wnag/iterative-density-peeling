@@ -1,6 +1,6 @@
 # IDP · 二维嵌套轮廓聚类
 
-**简体中文** · [English](README.en.md) · [T 版源码](radial_t/) · [实验结果](radial_t/means.csv) · [正式版 v3.0.0](https://github.com/jerry-wnag/iterative-density-peeling/releases/tag/v3.0.0)
+**简体中文** · [English](README.en.md) · [v3.1.0 源码](radial_v31/) · [实验结果](radial_v31/README.md) · [历史版 v3.0.0](https://github.com/jerry-wnag/iterative-density-peeling/releases/tag/v3.0.0)
 
 **Iterative Density Peeling** 将散点按由内向外的层序分簇。给定共同中心和层数 K，即使某一层缺了一段弧，或不同层的全局半径范围有重叠，算法仍可利用相邻角度的观测推断层号。
 
@@ -13,21 +13,25 @@
 
 **第 68 号样本 · 934 个点**　每个点沿自身半径画满所在扇区，颜色越深，重叠的弧线越多。橙色十字标出共同原点。四图共用比例尺，未做径向平滑，也未按层号着色。T 版采用 **128 等分**，每个扇区为 2.8125°。[放大查看](assets/idp-68-grid.png) · [原始坐标](https://github.com/jerry-wnag/iterative-density-peeling/blob/v2.0.0/radial_v2/examples/sample68.csv)
 
+## v3.1.0 · 自适应邻角
+
+对每条候选连边，算法分别向左右查找空隙。某一侧连续两个扇区没有足够的实测支撑时，该侧停止搜索。片段间的关系用于估计共同形变，再由 T 版确定物理层号。
+
+在 120 组稀有内层合成样本上，相比固定三邻角，最佳匹配稀有簇 IoU 从 **0.6857 提高到 0.6942**，分簇 ACC 从 88.68% 提高到 88.93%。平均提升较小，部分样本有退步。[方法、局限与对照](radial_v31/README.md) · [逐例结果](radial_v31/rare.csv)
+
 ## 快速运行
 
-在仓库根目录使用 Python 3.10 或更高版本运行。二维 T 版直接复用仓库中的 B 版，只依赖 NumPy。
+在仓库根目录使用 Python 3.10 或更高版本运行。
 
 ```bash
-python -m pip install "numpy>=1.23"
-python -m radial_t.example
-python -m unittest -v radial_t.test_t
+python -m pip install "numpy>=1.23" "scipy>=1.10"
+python -m unittest -v radial_v31.test_adaptive radial_t.test_t
+python -m radial_v31.benchmark --workers 4
 ```
-
-[示例](radial_t/example.py) 在第三层移除连续 12 个角微元。五层分别保留 128、128、116、128、128 个点。下方函数接受形状为 `(N, 2)` 的坐标数组和一个二维中心。
 
 ```python
 import numpy as np
-from radial_t import predict
+from radial_v31 import predict
 
 def cluster(xy, center, k):
     x, y = (np.asarray(xy) - center).T
@@ -35,15 +39,15 @@ def cluster(xy, center, k):
     return predict(turns, np.hypot(x, y), k=k)
 ```
 
-角度以周为单位。返回值按输入顺序排列，层号为 1 至 K，0 表示未决。可指定 `mode="B"` 或 `mode="V"` 做对照。
+角度以周为单位，返回值按输入顺序排列，层号为 1 至 K，0 表示未决。指定 `method="f3"` 可运行冻结对照。
 
 ## T 版如何区分相邻密度带
 
-当前二维实验版 **T** 在建立初始参考窗口时检查相邻密度带。左右邻角都能看到分开的双带时，保留窄间隙。如果一条轨迹能解释两组点，则暂缓把它们计作两层。下图中两对点的径向间距接近，左图的点来自同一层，右图的点来自不同层。
+**T** 模块 在建立初始参考窗口时检查相邻密度带。左右邻角都能看到分开的双带时，保留窄间隙。如果一条轨迹能解释两组点，则暂缓把它们计作两层。下图中两对点的径向间距接近，左图的点来自同一层，右图的点来自不同层。
 
 ![合成样本中同层位移与相邻双层的区别](radial_t/examples.png)
 
-## 二维验证
+## 历史 B、V、T 版对照
 
 | 数据与指标 | 条件数 | B · 正式版 | V · 提前占位 | T · 邻角核验 |
 | --- | ---: | ---: | ---: | ---: |
