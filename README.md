@@ -1,10 +1,30 @@
-# IDP v4.0.0 · 二维嵌套轮廓聚类
+# IDP v4.1.0 · 二维嵌套轮廓聚类
 
-**简体中文** · [English](README.en.md) · [当前源码](idp_v4/) · [回归测试](idp_v4/test_v4.py)
+**简体中文** · [English](README.en.md) · [改进版 G2 源码](idp_v4/g2.py) · [失效边界与逐例数据](docs/g2/README.md)
 
-**最新版 v4.0.0** 在已知公共内部中心的条件下，从无序二维点云自动恢复闭环并计层。适用于完整且采样较密的嵌套曲线。无需预设层数 K。
+新增 G2 候选边筛选，适用于各层沿弧长等距采样的完整嵌套环。指定所有环共有的内部中心后，算法在初始配对和端点修复前筛选候选，无需提供层数。原 v4 接口保持不变。
 
-## 快速运行
+**失效边界**　等距合成样本 576/576 组完整恢复，其中 288 组只更换采样起点和点序。六类对照形状改为独立随机弧长采样后，144 组均未输出闭环。首轮距离上限仅允许 13.42% 的真实邻接通过。零跨层是实验观测，无法保证任意输入都不跨层。标签 0 表示未决。
+
+```bash
+python -m pip install ".[benchmark]"
+python -m unittest -v idp_v4.test_g2
+python -m idp_v4.g2_benchmark iid > iid.csv
+```
+
+```python
+from idp_v4.g2 import predict, contours
+from idp_v4.benchmark import generate
+
+xy, *_ = generate(6, 14, sample="regular")
+labels = predict(xy, center=(0, 0))
+rings = contours(xy)
+print(len(rings), (labels == 0).sum())  # 9, 0
+```
+
+## v4.0 基线（关闭端点修复）
+
+### 快速运行
 
 在仓库根目录使用 Python 3.10 或以上版本运行。
 
@@ -26,7 +46,7 @@ print(len(rings), (labels == 0).sum())  # 9, 0
 
 自备数据时，将 xy 换成形状为 (n, 2) 的有限坐标数组。点须互异，且不与公共中心重合。标签按输入顺序返回，恢复出的环按绝对面积由小到大编号，0 表示未决。每个环记录沿曲线排列的原始点索引。
 
-## 算法与适用范围
+### 算法与适用范围
 
 保留精确角度。每个点根据弦长和方向从最近 6 个邻点中选出一对，只保留双向认可的边。提取绕中心一圈的闭环，整环剥离后重新计算邻域。端点续接已关闭。找不到新环时，剩余点保留为未决。
 
@@ -71,7 +91,7 @@ v3.2.0、v3.1.0、v3.0.0、T、V、v2.0.0 及冻结版 0.3.0 均保留为实验�
 
 [算法与局限](radial_partial/README.md) · [710 号样本对照图](radial_partial/case710.png) · [新种子结果](radial_partial/data/new_summary.csv)
 
-## 快速运行
+### 快速运行
 
 在仓库根目录使用 Python 3.10 或更高版本运行。
 

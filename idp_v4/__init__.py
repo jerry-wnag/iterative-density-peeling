@@ -1,10 +1,10 @@
-"""IDP 4.0.0: peel complete contours, leaving open fragments unassigned."""
+"""IDP 4.1.0: peel complete contours, leaving open fragments unassigned."""
 import numpy as np
 from scipy.spatial import cKDTree
 from scipy.sparse import csr_matrix
 from scipy.sparse.csgraph import connected_components
 
-__version__ = "4.0.0"
+__version__ = "4.1.0"
 __all__ = ["predict", "contours"]
 
 

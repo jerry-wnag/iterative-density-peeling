@@ -1,10 +1,30 @@
-# IDP v4.0.0 · Nested planar contours
+# IDP v4.1.0 · Nested planar contours
 
-[简体中文](README.md) · **English** · [Current source](idp_v4/) · [Tests](idp_v4/test_v4.py)
+[简体中文](README.md) · **English** · [G2 source](idp_v4/g2.py) · [Failure cases and paired data (Chinese)](docs/g2/README.md)
 
-**Latest version · v4.0.0** estimates the number of closed rings from unordered 2D points around a supplied center. Use it for complete, densely sampled nested curves. The v3 API with a known layer count remains separate.
+Use the optional G2 filter for complete nested contours sampled at equal arc-length intervals within each layer. Supply a center inside every ring. The filter applies before pair selection and endpoint repair. The original v4 API remains available.
 
-## Quick start
+**Failure boundary.** The filter recovered all nine rings in 576 regular synthetic trials, including 288 trials with new starting phases on the same shapes. It returned **no rings in 144 independent random sampling trials**. Only 13.42% of true edges met the initial length cap. Zero observed cross-layer edges does not establish a general guarantee. Irregular spacing, gaps, a misplaced center or closely spaced layers can cause missed rings or wrong links. A zero label means unresolved.
+
+```bash
+python -m pip install ".[benchmark]"
+python -m unittest -v idp_v4.test_g2
+python -m idp_v4.g2_benchmark iid > iid.csv
+```
+
+```python
+from idp_v4.g2 import predict, contours
+from idp_v4.benchmark import generate
+
+xy, *_ = generate(6, 14, sample="regular")
+labels = predict(xy, center=(0, 0))
+rings = contours(xy)
+print(len(rings), (labels == 0).sum())  # 9, 0
+```
+
+## v4.0 baseline without endpoint repair
+
+### Quick start
 
 From the repository root with Python 3.10 or newer
 
@@ -26,7 +46,7 @@ print(len(rings), (labels == 0).sum())  # 9, 0
 
 Replace the example with a finite array of shape (n, 2) containing distinct points. Provide a common interior center distinct from the samples. Labels follow input order. Positive labels sort recovered rings by increasing absolute area. Zero means unresolved. Each ring contains ordered input indices.
 
-## Method and limitations
+### Method and limitations
 
 Keep exact angles. Each point chooses a pair among its six nearest neighbors using chord length and direction. Retain mutual choices, peel closed components winding once around the center and rebuild the graph. Endpoint repair is disabled. Open fragments remain unresolved when no new ring closes.
 
@@ -71,7 +91,7 @@ Rank accuracy preserves physical layer order. Clustering ACC allows a one-to-one
 
 [Methods and limitations](radial_partial/README.md) · [Case 710](radial_partial/case710.png) · [New-seed results](radial_partial/data/new_summary.csv)
 
-## Quick start
+### Quick start
 
 Run from the repository root with Python 3.10 or later.
 

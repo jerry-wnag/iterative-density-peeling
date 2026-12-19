@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "idp-spr-integrated"
-version = "4.0.0"
+version = "4.1.0"
 description = "IDP for nested planar contours and legacy density clustering"
 requires-python = ">=3.10"
 dependencies = ["numpy", "scipy"]
@@ -12,3 +12,6 @@ readme = "README.md"
 
 [tool.setuptools]
 packages = ["idp", "idp_v4"]
+
+[project.optional-dependencies]
+benchmark = ["shapely>=2"]
