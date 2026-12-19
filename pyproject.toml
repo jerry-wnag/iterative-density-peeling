@@ -4,14 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "idp-spr-integrated"
-version = "4.1.0"
-description = "IDP for nested planar contours and legacy density clustering"
+version = "3.2.0"
+description = "IDP multi-window layer ordering for nested planar contours with known K"
 requires-python = ">=3.10"
-dependencies = ["numpy", "scipy"]
+dependencies = ["numpy>=1.23", "scipy>=1.10"]
 readme = "README.md"
 
 [tool.setuptools]
-packages = ["idp", "idp_v4"]
-
-[project.optional-dependencies]
-benchmark = ["shapely>=2"]
+packages = ["idp", "radial_partial", "radial_v31", "radial_t", "radial_v3", "radial_v3.idp_radial", "radial_v3.idp_radial.gap06"]
