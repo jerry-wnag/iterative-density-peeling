@@ -1,6 +1,51 @@
-# IDP · Clustering nested contours in 2D
+# IDP v4.0.0 · Nested planar contours
 
-[简体中文](README.md) · **English** · [v3.2.0 source](radial_partial/) · [Benchmarks](radial_partial/README.md) · [Previous release v3.1.0](https://github.com/jerry-wnag/iterative-density-peeling/releases/tag/v3.1.0)
+[简体中文](README.md) · **English** · [Current source](idp_v4/) · [Tests](idp_v4/test_v4.py)
+
+**Latest version · v4.0.0** estimates the number of closed rings from unordered 2D points around a supplied center. Use it for complete, densely sampled nested curves. The v3 API with a known layer count remains separate.
+
+## Quick start
+
+From the repository root with Python 3.10 or newer
+
+```bash
+python -m pip install .
+python -m unittest -v idp_v4.test_v4
+python -m idp_v4.benchmark > results.csv
+```
+
+```python
+from idp_v4 import predict, contours
+from idp_v4.test_v4 import g2
+
+xy, _, _ = g2()
+labels = predict(xy, center=(0, 0))
+rings = contours(xy)
+print(len(rings), (labels == 0).sum())  # 9, 0
+```
+
+Replace the example with a finite array of shape (n, 2) containing distinct points. Provide a common interior center distinct from the samples. Labels follow input order. Positive labels sort recovered rings by increasing absolute area. Zero means unresolved. Each ring contains ordered input indices.
+
+## Method and limitations
+
+Keep exact angles. Each point chooses a pair among its six nearest neighbors using chord length and direction. Retain mutual choices, peel closed components winding once around the center and rebuild the graph. Endpoint repair is disabled. Open fragments remain unresolved when no new ring closes.
+
+G2 recovered 5,376 of 5,376 edges. In 576 synthetic nine-layer cases, 194 recovered every edge. No cross-layer edges or skipped neighbors were observed among accepted connections. These are empirical results. The solver does not certify geometric simplicity or nesting.
+
+| Sampling | All nine rings exact |
+|---|---:|
+| Stratified, central 64% | 101/144 |
+| Full-bin jitter | 78/144 |
+| Half density | 15/144 |
+| Independent uniform arc length | 0/144 |
+
+Independent draws can leave a true neighbor outside the mutual six-neighbor graph. No rings were returned in this last group. [Generator and scoring](idp_v4/benchmark.py)
+
+## Experimental versions
+
+v3.2.0, v3.1.0, v3.0.0, T, V, v2.0.0 and the frozen 0.3.0 are retained as experimental references. Their interfaces, data assumptions and benchmarks apply to those versions only. The examples below use the experimental APIs.
+
+[Multi-window v3.2](radial_partial/) · [Adaptive v3.1](radial_v31/) · [B v3.0](radial_v3/) · [T and V](radial_t/)
 
 **Iterative Density Peeling** assigns points to ordered layers around a supplied center. It takes the layer count K as input and uses observations at nearby angles to handle missing arcs and overlapping radial ranges.
 
@@ -62,7 +107,7 @@ The **T** module checks the initial reference windows. Two bands that reappear o
 
 ## Earlier B, V and T comparisons
 
-| Condition and metric | Trials | B · release | V · deferred slots | T · angular checks |
+| Condition and metric | Trials | B · experimental | V · deferred slots | T · angular checks |
 | --- | ---: | ---: | ---: | ---: |
 | Staggered occlusion, mIoU | 500 | 0.9950 | 0.9956 | 0.9956 |
 | Complex deformation, mIoU | 180 | 0.6750 | 0.7103 | 0.7119 |
@@ -80,8 +125,8 @@ On new sparse synthetic inputs, 12,347 unambiguous candidate pairs did not co-oc
 ## Versions
 
 - [Experimental 2D T](radial_t/verify.py) builds on [V's slot initialization](radial_t/initial.py).
-- [Stable 2D B v3.0.0](radial_v3/README.en.md) includes an installable package and [benchmark records](research/extensions/2026-12-16/README.en.md).
+- [Experimental 2D B v3.0.0](radial_v3/README.en.md) includes an installable package and [benchmark records](research/extensions/2026-12-16/README.en.md).
 - [v2.0.0](https://github.com/jerry-wnag/iterative-density-peeling/releases/tag/v2.0.0) contains the five-layer method.
-- [Frozen 0.3.0](https://github.com/jerry-wnag/iterative-density-peeling/blob/82c4aa716ef4484e6097c0d23cedde476d455499/README.en.md) remains in [idp/](idp/). Running `pip install .` at the repository root installs this historical package. [Algorithm](docs/algorithm.en.md) · [Reproduction guide](docs/reproducing.en.md)
+- [Frozen 0.3.0](https://github.com/jerry-wnag/iterative-density-peeling/blob/82c4aa716ef4484e6097c0d23cedde476d455499/README.en.md) remains in [idp/](idp/). The legacy import remains available in v4. [Algorithm](docs/algorithm.en.md) · [Reproduction guide](docs/reproducing.en.md)
 
 [MIT license](LICENSE) · [Third-party dependencies and data](docs/third-party.en.md)

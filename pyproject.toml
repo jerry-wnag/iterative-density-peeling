@@ -4,11 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "idp-spr-integrated"
-version = "0.3.0"
-description = "Geometric clustering with recursive density partition, MST separation and majority peeling"
+version = "4.0.0"
+description = "IDP for nested planar contours and legacy density clustering"
 requires-python = ">=3.10"
 dependencies = ["numpy", "scipy"]
 readme = "README.md"
 
 [tool.setuptools]
-packages = ["idp"]
+packages = ["idp", "idp_v4"]
